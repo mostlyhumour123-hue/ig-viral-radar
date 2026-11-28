@@ -974,7 +974,7 @@ def short_line(p, i):
     stats = (f"💬 {fmt_num(p.get('comments'))}" if p.get("likes_hidden") else f"❤️ {fmt_num(p.get('likes'))}")
     if p.get("views"):
         stats += f" · ▶️ {fmt_num(p['views'])}"
-    speed = " 🚀" if p.get("flag_reason") == "speed" else ""
+    speed = " 🚀" if p.get("flag_reason") == "speed" else " ⚡ early" if p.get("flag_reason") == "early" else ""
     text = f" — <i>{escape(p['search_query'][:60])}</i>" if p.get("search_query") else ""
     link = f" · <a href=\"{escape(p['permalink'])}\">open</a>" if p.get("permalink") else ""
     xl = f" · <a href=\"{escape(p['x_search_url'])}\">X</a>" if p.get("x_search_url") else ""
@@ -1229,10 +1229,16 @@ def main():
                 if (p["in_window"] and p["tier"] == "normal" and p["speed"] >= cfg["speed_threshold"]
                         and rate >= cfg["min_gain_per_hour"] and p["engagement"] >= cfg["min_engagement"]):
                     p["tier"], p["flag_reason"] = "rising", "speed"
+        # Early signal (from this radar's own history: posts that ended up viral were already at ~1.5x
+        # the usual-post curve at 2-4h, while ordinary posts were at ~0.2x). Flags them hours sooner.
+        if (p["in_window"] and p["tier"] == "normal" and p["age_hours"] <= cfg.get("early_hours", 6)
+                and p["age_hours"] >= 0.75 and p["score"] >= cfg.get("early_threshold", 1.5)
+                and p["engagement"] >= cfg["min_engagement"]):
+            p["tier"], p["flag_reason"] = "rising", "early"
         p["vscore"] = viral_score(p)
         if p["tier"] == "viral" and p["vscore"] < cfg["min_vscore_viral"]:
             p["tier"] = "rising"
-        if p["tier"] == "rising" and p["vscore"] < cfg["min_vscore_rising"]:
+        if p["tier"] == "rising" and p["vscore"] < cfg["min_vscore_rising"] and p.get("flag_reason") != "early":
             p["tier"], p["flag_reason"] = "normal", None
 
         if (p["in_window"] and p["tier"] != "normal") or p["id"] in archive["posts"]:
