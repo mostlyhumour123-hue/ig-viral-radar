@@ -280,7 +280,7 @@ def engagement(m, cfg):
 def age_curve(age_h):
     """Rough share of a post's lifetime engagement reached by this age.
     Heuristic: grows with sqrt(time), ~100% at 24h, floored at 20%."""
-    return max(0.2, min(1.0, (age_h / 24) ** 0.5))
+    return max(0.2, min(1.0, (max(age_h, 0) / 24) ** 0.5))
 
 
 def expected_rate(base, age_h):
@@ -374,7 +374,7 @@ def analyse_account(bd, cfg, now):
     for m in media:
         if not m.get("timestamp"):
             continue
-        age_h = (now - parse_ts(m["timestamp"])).total_seconds() / 3600
+        age_h = max(0.0, (now - parse_ts(m["timestamp"])).total_seconds() / 3600)  # a post stamped a moment "in the future" broke the maths
         m["_age_h"] = age_h
         if age_h <= cfg["track_hours"]:
             tracked.append(m)
