@@ -233762,13 +233762,6 @@
       "peak_age": 3.5,
       "points": [
         [
-          14.46,
-          7.89,
-          11433,
-          146,
-          null
-        ],
-        [
           14.96,
           7.89,
           11631,
@@ -234600,6 +234593,13 @@
           14443,
           167,
           null
+        ],
+        [
+          71.46,
+          5.55,
+          14445,
+          167,
+          null
         ]
       ],
       "result_24": {
@@ -234628,13 +234628,13 @@
       },
       "status": "live",
       "last": {
-        "age": 71.0,
+        "age": 71.5,
         "score": 5.55,
         "vscore": 67,
-        "likes": 14109,
+        "likes": 14111,
         "comments": 167,
         "views": null,
-        "engagement": 14443
+        "engagement": 14445
       },
       "search_query": "In case you haven’t seen anything beautiful",
       "search_source": "on-image text",
@@ -236155,13 +236155,6 @@
       "peak_age": 18.1,
       "points": [
         [
-          13.07,
-          34.88,
-          369414,
-          489,
-          null
-        ],
-        [
           13.56,
           35.22,
           380692,
@@ -236993,6 +236986,13 @@
           43386,
           1333,
           null
+        ],
+        [
+          71.56,
+          1.78,
+          43425,
+          1337,
+          null
         ]
       ],
       "result_24": {
@@ -237021,13 +237021,13 @@
       },
       "status": "live",
       "last": {
-        "age": 71.1,
-        "score": 1.79,
+        "age": 71.6,
+        "score": 1.78,
         "vscore": 41,
-        "likes": 40720,
-        "comments": 1333,
+        "likes": 40751,
+        "comments": 1337,
         "views": null,
-        "engagement": 43386
+        "engagement": 43425
       },
       "search_query": "Jim Carrey is reportedly set to star alongside Macaulay Culkin in the",
       "search_source": "on-image text",
@@ -237052,13 +237052,6 @@
       "peak_tier": "viral",
       "peak_age": 16.4,
       "points": [
-        [
-          11.45,
-          94.85,
-          940532,
-          1245,
-          null
-        ],
         [
           11.94,
           97.58,
@@ -237891,6 +237884,13 @@
           58582,
           3219,
           null
+        ],
+        [
+          69.95,
+          2.41,
+          58627,
+          3223,
+          null
         ]
       ],
       "result_24": {
@@ -237919,13 +237919,13 @@
       },
       "status": "live",
       "last": {
-        "age": 69.4,
-        "score": 2.42,
+        "age": 69.9,
+        "score": 2.41,
         "vscore": 49,
-        "likes": 52144,
-        "comments": 3219,
+        "likes": 52181,
+        "comments": 3223,
         "views": null,
-        "engagement": 58582
+        "engagement": 58627
       },
       "search_query": "G Kevin Feige reportedly revealed this about the biggest secret Marvel is",
       "search_source": "on-image text",
@@ -247550,7 +247550,7 @@
         "label": "💤 Fizzled out",
         "stale": false
       },
-      "status": "live",
+      "status": "done",
       "last": {
         "age": 65.2,
         "score": 0.24,
@@ -256144,13 +256144,6 @@
       "peak_age": 18.2,
       "points": [
         [
-          8.42,
-          1.96,
-          128577,
-          94,
-          109195
-        ],
-        [
           8.91,
           2.11,
           142255,
@@ -256982,6 +256975,13 @@
           275525,
           250,
           265796
+        ],
+        [
+          66.91,
+          2.14,
+          236669,
+          250,
+          266181
         ]
       ],
       "result_24": {
@@ -257010,13 +257010,13 @@
       },
       "status": "live",
       "last": {
-        "age": 66.4,
-        "score": 2.49,
-        "vscore": 40,
+        "age": 66.9,
+        "score": 2.14,
+        "vscore": 36,
         "likes": null,
         "comments": 250,
-        "views": 265796,
-        "engagement": 275525
+        "views": 266181,
+        "engagement": 236669
       },
       "search_query": "Still one of the coolest things I've ever seen",
       "search_source": "on-image text",
@@ -261441,13 +261441,6 @@
       "peak_age": 68.9,
       "points": [
         [
-          12.43,
-          1.8,
-          937,
-          7,
-          null
-        ],
-        [
           12.92,
           1.83,
           970,
@@ -262279,6 +262272,13 @@
           8627,
           265,
           null
+        ],
+        [
+          70.92,
+          8.58,
+          8652,
+          265,
+          null
         ]
       ],
       "result_24": {
@@ -262307,13 +262307,13 @@
       },
       "status": "live",
       "last": {
-        "age": 70.4,
-        "score": 8.57,
-        "vscore": 76,
-        "likes": 8097,
+        "age": 70.9,
+        "score": 8.58,
+        "vscore": 75,
+        "likes": 8122,
         "comments": 265,
         "views": null,
-        "engagement": 8627
+        "engagement": 8652
       },
       "search_query": "category hispanics latinas who look insanely arab",
       "search_source": "on-image text",
@@ -265423,6 +265423,13 @@
           5591,
           430,
           null
+        ],
+        [
+          54.0,
+          1.86,
+          5595,
+          430,
+          null
         ]
       ],
       "result_24": {
@@ -265451,13 +265458,13 @@
       },
       "status": "live",
       "last": {
-        "age": 53.5,
+        "age": 54.0,
         "score": 1.86,
         "vscore": 34,
-        "likes": 4731,
+        "likes": 4735,
         "comments": 430,
         "views": null,
-        "engagement": 5591
+        "engagement": 5595
       },
       "search_query": "Who poisoned the king OISONED Sok WHO KING",
       "search_source": "on-image text",
@@ -266300,6 +266307,13 @@
           126049,
           12359,
           null
+        ],
+        [
+          57.02,
+          42.75,
+          128427,
+          12526,
+          null
         ]
       ],
       "result_24": {
@@ -266328,13 +266342,13 @@
       },
       "status": "live",
       "last": {
-        "age": 56.5,
-        "score": 42.0,
+        "age": 57.0,
+        "score": 42.75,
         "vscore": 86,
-        "likes": 101331,
-        "comments": 12359,
+        "likes": 103375,
+        "comments": 12526,
         "views": null,
-        "engagement": 126049
+        "engagement": 128427
       },
       "search_query": "lf you're right brained you see a whale lf you're left brained",
       "search_source": "on-image text",
@@ -266359,13 +266373,6 @@
       "peak_tier": "rising",
       "peak_age": 37.5,
       "points": [
-        [
-          11.0,
-          0.15,
-          2114,
-          32,
-          null
-        ],
         [
           11.49,
           0.15,
@@ -267198,6 +267205,13 @@
           3488,
           54,
           null
+        ],
+        [
+          69.49,
+          1.16,
+          3490,
+          54,
+          null
         ]
       ],
       "result_24": {
@@ -267226,13 +267240,13 @@
       },
       "status": "live",
       "last": {
-        "age": 69.0,
+        "age": 69.5,
         "score": 1.16,
         "vscore": 17,
-        "likes": 3380,
+        "likes": 3382,
         "comments": 54,
         "views": null,
-        "engagement": 3488
+        "engagement": 3490
       },
       "search_query": "we Drip Daddy ghee Odripdaddydosh Very realistic",
       "search_source": "on-image text",
@@ -267257,13 +267271,6 @@
       "peak_tier": "rising",
       "peak_age": 38.4,
       "points": [
-        [
-          11.87,
-          0.13,
-          1965,
-          11,
-          null
-        ],
         [
           12.36,
           0.13,
@@ -268096,6 +268103,13 @@
           3697,
           18,
           null
+        ],
+        [
+          70.36,
+          1.23,
+          3699,
+          18,
+          null
         ]
       ],
       "result_24": {
@@ -268124,13 +268138,13 @@
       },
       "status": "live",
       "last": {
-        "age": 69.9,
+        "age": 70.4,
         "score": 1.23,
         "vscore": 19,
-        "likes": 3661,
+        "likes": 3663,
         "comments": 18,
         "views": null,
-        "engagement": 3697
+        "engagement": 3699
       },
       "search_query": "Name an actor with more range you can't ims es",
       "search_source": "on-image text",
@@ -268945,6 +268959,13 @@
           64704,
           100,
           808757
+        ],
+        [
+          53.77,
+          2.75,
+          64744,
+          100,
+          809397
         ]
       ],
       "result_24": {
@@ -268973,13 +268994,13 @@
       },
       "status": "live",
       "last": {
-        "age": 53.3,
+        "age": 53.8,
         "score": 2.75,
         "vscore": 52,
-        "likes": 64504,
+        "likes": 64544,
         "comments": 100,
-        "views": 808757,
-        "engagement": 64704
+        "views": 809397,
+        "engagement": 64744
       },
       "search_query": "i’ve only just realised bc this video came up on my for",
       "search_source": "caption",
@@ -269794,6 +269815,13 @@
           172175,
           357,
           null
+        ],
+        [
+          53.93,
+          5.59,
+          172537,
+          357,
+          null
         ]
       ],
       "result_24": {
@@ -269822,13 +269850,13 @@
       },
       "status": "live",
       "last": {
-        "age": 53.4,
+        "age": 53.9,
         "score": 5.59,
         "vscore": 71,
-        "likes": 171461,
+        "likes": 171823,
         "comments": 357,
         "views": null,
-        "engagement": 172175
+        "engagement": 172537
       },
       "search_query": "alr bro",
       "search_source": "caption",
@@ -271373,6 +271401,13 @@
           30854,
           277,
           485193
+        ],
+        [
+          51.74,
+          3.81,
+          30867,
+          277,
+          485477
         ]
       ],
       "result_24": {
@@ -271401,13 +271436,13 @@
       },
       "status": "live",
       "last": {
-        "age": 51.2,
+        "age": 51.7,
         "score": 3.81,
         "vscore": 60,
-        "likes": 30300,
+        "likes": 30313,
         "comments": 277,
-        "views": 485193,
-        "engagement": 30854
+        "views": 485477,
+        "engagement": 30867
       },
       "search_query": "Stake com Tanner Jeannot vs Tyrel Bauer FIGHT OF THE YEAR G",
       "search_source": "on-image text",
@@ -272201,6 +272236,13 @@
           105205,
           814,
           null
+        ],
+        [
+          52.58,
+          9.26,
+          105281,
+          814,
+          null
         ]
       ],
       "result_24": {
@@ -272229,13 +272271,13 @@
       },
       "status": "live",
       "last": {
-        "age": 52.1,
+        "age": 52.6,
         "score": 9.26,
         "vscore": 71,
-        "likes": 103577,
+        "likes": 103653,
         "comments": 814,
         "views": null,
-        "engagement": 105205
+        "engagement": 105281
       },
       "search_query": "i237 it’s over",
       "search_source": "on-image text",
@@ -273125,7 +273167,7 @@
         "label": "💤 Fizzled out",
         "stale": false
       },
-      "status": "live",
+      "status": "done",
       "last": {
         "age": 67.4,
         "score": 0.84,
@@ -273158,13 +273200,6 @@
       "peak_tier": "rising",
       "peak_age": 47.5,
       "points": [
-        [
-          2.52,
-          0.62,
-          1271,
-          9,
-          null
-        ],
         [
           3.01,
           0.56,
@@ -273997,6 +274032,13 @@
           13418,
           71,
           null
+        ],
+        [
+          59.52,
+          1.0,
+          13477,
+          71,
+          null
         ]
       ],
       "result_24": {
@@ -274025,13 +274067,13 @@
       },
       "status": "live",
       "last": {
-        "age": 59.0,
-        "score": 1.25,
-        "vscore": 29,
-        "likes": 13276,
+        "age": 59.5,
+        "score": 1.0,
+        "vscore": 25,
+        "likes": 13335,
         "comments": 71,
         "views": null,
-        "engagement": 13418
+        "engagement": 13477
       },
       "search_query": "Hubert Smielecki as Apollo in Percy Jackson and the Olympians ’",
       "search_source": "on-image text",
@@ -274056,13 +274098,6 @@
       "peak_tier": "viral",
       "peak_age": 50.2,
       "points": [
-        [
-          5.18,
-          1.39,
-          4095,
-          29,
-          null
-        ],
         [
           5.68,
           1.42,
@@ -274895,6 +274930,13 @@
           48761,
           392,
           null
+        ],
+        [
+          62.18,
+          3.63,
+          48976,
+          393,
+          null
         ]
       ],
       "result_24": {
@@ -274923,13 +274965,13 @@
       },
       "status": "live",
       "last": {
-        "age": 61.7,
-        "score": 4.56,
-        "vscore": 58,
-        "likes": 47977,
-        "comments": 392,
+        "age": 62.2,
+        "score": 3.63,
+        "vscore": 65,
+        "likes": 48190,
+        "comments": 393,
         "views": null,
-        "engagement": 48761
+        "engagement": 48976
       },
       "search_query": "Nicole Richie’s daughter Kate Madden makes her modeling debut at 18 after",
       "search_source": "on-image text",
@@ -276653,13 +276695,6 @@
       "peak_age": 70.5,
       "points": [
         [
-          14.02,
-          1.47,
-          914,
-          7,
-          null
-        ],
-        [
           14.52,
           1.58,
           999,
@@ -277491,6 +277526,13 @@
           4499,
           15,
           null
+        ],
+        [
+          71.52,
+          13.76,
+          4500,
+          15,
+          null
         ]
       ],
       "result_24": {
@@ -277519,13 +277561,13 @@
       },
       "status": "live",
       "last": {
-        "age": 71.0,
+        "age": 71.5,
         "score": 13.76,
         "vscore": 40,
-        "likes": 4469,
+        "likes": 4470,
         "comments": 15,
         "views": null,
-        "engagement": 4499
+        "engagement": 4500
       },
       "search_query": "You're a real one Craig Alexandra Daddario is reportedly the leading contender",
       "search_source": "on-image text",
@@ -278346,9 +278388,9 @@
       "first_flag_age": 1.9,
       "first_tier": "rising",
       "flag_reason": "score",
-      "peak_score": 4.67,
+      "peak_score": 4.7,
       "peak_tier": "rising",
-      "peak_age": 50.7,
+      "peak_age": 51.2,
       "points": [
         [
           0.35,
@@ -279091,6 +279133,13 @@
           8830,
           40,
           null
+        ],
+        [
+          51.2,
+          4.7,
+          8840,
+          40,
+          null
         ]
       ],
       "result_24": {
@@ -279119,13 +279168,13 @@
       },
       "status": "live",
       "last": {
-        "age": 50.7,
-        "score": 4.67,
-        "vscore": 62,
-        "likes": 8750,
+        "age": 51.2,
+        "score": 4.7,
+        "vscore": 63,
+        "likes": 8760,
         "comments": 40,
         "views": null,
-        "engagement": 8830
+        "engagement": 8840
       },
       "search_query": "our girlis a classy lady now og Tae",
       "search_source": "on-image text",
@@ -279150,13 +279199,6 @@
       "peak_tier": "viral",
       "peak_age": 52.6,
       "points": [
-        [
-          7.65,
-          0.43,
-          1553,
-          11,
-          null
-        ],
         [
           8.15,
           0.76,
@@ -279989,6 +280031,13 @@
           104684,
           1522,
           null
+        ],
+        [
+          64.65,
+          7.81,
+          105224,
+          1527,
+          null
         ]
       ],
       "result_24": {
@@ -280017,13 +280066,13 @@
       },
       "status": "live",
       "last": {
-        "age": 64.1,
-        "score": 9.79,
-        "vscore": 80,
-        "likes": 101640,
-        "comments": 1522,
+        "age": 64.6,
+        "score": 7.81,
+        "vscore": 83,
+        "likes": 102170,
+        "comments": 1527,
         "views": null,
-        "engagement": 104684
+        "engagement": 105224
       },
       "search_query": "Zohran Mamdani has officially hired NYC's first executive director of music to",
       "search_source": "on-image text",
@@ -280898,13 +280947,6 @@
       "peak_age": 48.8,
       "points": [
         [
-          0.28,
-          0.01,
-          23,
-          0,
-          null
-        ],
-        [
           0.79,
           0.04,
           105,
@@ -281736,6 +281778,13 @@
           229654,
           4792,
           null
+        ],
+        [
+          57.79,
+          6.78,
+          230792,
+          4812,
+          null
         ]
       ],
       "result_24": {
@@ -281764,13 +281813,13 @@
       },
       "status": "live",
       "last": {
-        "age": 57.3,
-        "score": 6.82,
+        "age": 57.8,
+        "score": 6.78,
         "vscore": 78,
-        "likes": 220070,
-        "comments": 4792,
+        "likes": 221168,
+        "comments": 4812,
         "views": null,
-        "engagement": 229654
+        "engagement": 230792
       },
       "search_query": "Facts News Thieves are now targeting Al data center construction sites with",
       "search_source": "on-image text",
@@ -281795,13 +281844,6 @@
       "peak_tier": "rising",
       "peak_age": 11.2,
       "points": [
-        [
-          0.25,
-          0.32,
-          2844,
-          53,
-          106406
-        ],
         [
           0.75,
           0.81,
@@ -282634,6 +282676,13 @@
           64520,
           380,
           1923281
+        ],
+        [
+          57.75,
+          2.38,
+          64540,
+          380,
+          1924520
         ]
       ],
       "result_24": {
@@ -282662,13 +282711,13 @@
       },
       "status": "live",
       "last": {
-        "age": 57.2,
-        "score": 2.39,
-        "vscore": 49,
-        "likes": 63760,
+        "age": 57.7,
+        "score": 2.38,
+        "vscore": 48,
+        "likes": 63780,
         "comments": 380,
-        "views": 1923281,
-        "engagement": 64520
+        "views": 1924520,
+        "engagement": 64540
       },
       "search_query": "Rockstar absolutely cooked vnth thic rancitinn",
       "search_source": "on-image text",
@@ -283406,6 +283455,13 @@
           143273,
           130,
           430029
+        ],
+        [
+          49.13,
+          1.62,
+          123068,
+          130,
+          430682
         ]
       ],
       "result_24": {
@@ -283434,13 +283490,13 @@
       },
       "status": "live",
       "last": {
-        "age": 48.6,
-        "score": 1.86,
-        "vscore": 40,
+        "age": 49.1,
+        "score": 1.62,
+        "vscore": 36,
         "likes": null,
         "comments": 130,
-        "views": 430029,
-        "engagement": 143273
+        "views": 430682,
+        "engagement": 123068
       },
       "search_query": "This scene from Twilight’ will never NOT be funny ey aa",
       "search_source": "on-image text",
@@ -284234,6 +284290,13 @@
           11356,
           14,
           null
+        ],
+        [
+          53.08,
+          1.0,
+          11364,
+          14,
+          null
         ]
       ],
       "result_24": {
@@ -284262,13 +284325,13 @@
       },
       "status": "live",
       "last": {
-        "age": 52.6,
+        "age": 53.1,
         "score": 1.0,
         "vscore": 25,
-        "likes": 11328,
+        "likes": 11336,
         "comments": 14,
         "views": null,
-        "engagement": 11356
+        "engagement": 11364
       },
       "search_query": "why does the gta6 map kinda look like peter",
       "search_source": "on-image text",
@@ -285069,6 +285132,13 @@
           11079,
           18,
           null
+        ],
+        [
+          53.97,
+          0.98,
+          11088,
+          18,
+          null
         ]
       ],
       "result_24": {
@@ -285097,13 +285167,13 @@
       },
       "status": "live",
       "last": {
-        "age": 53.5,
+        "age": 54.0,
         "score": 0.98,
         "vscore": 25,
-        "likes": 11043,
+        "likes": 11052,
         "comments": 18,
         "views": null,
-        "engagement": 11079
+        "engagement": 11088
       },
       "search_query": "know kids at auditions were speaking about her like she’s voldemort The",
       "search_source": "on-image text",
@@ -285128,13 +285198,6 @@
       "peak_tier": "rising",
       "peak_age": 21.3,
       "points": [
-        [
-          9.78,
-          0.72,
-          10478,
-          485,
-          null
-        ],
         [
           10.27,
           0.72,
@@ -285967,6 +286030,13 @@
           17748,
           884,
           null
+        ],
+        [
+          68.27,
+          1.56,
+          17751,
+          884,
+          null
         ]
       ],
       "result_24": {
@@ -285995,13 +286065,13 @@
       },
       "status": "live",
       "last": {
-        "age": 67.8,
+        "age": 68.3,
         "score": 1.56,
         "vscore": 37,
-        "likes": 15980,
+        "likes": 15983,
         "comments": 884,
         "views": null,
-        "engagement": 17748
+        "engagement": 17751
       },
       "search_query": "Can we all agree ina Ny Wee",
       "search_source": "on-image text",
@@ -286026,13 +286096,6 @@
       "peak_tier": "rising",
       "peak_age": 22.5,
       "points": [
-        [
-          10.49,
-          0.47,
-          7195,
-          61,
-          null
-        ],
         [
           10.98,
           0.48,
@@ -286865,6 +286928,13 @@
           13047,
           94,
           null
+        ],
+        [
+          68.98,
+          1.15,
+          13058,
+          95,
+          null
         ]
       ],
       "result_24": {
@@ -286893,13 +286963,13 @@
       },
       "status": "live",
       "last": {
-        "age": 68.5,
+        "age": 69.0,
         "score": 1.15,
         "vscore": 29,
-        "likes": 12859,
-        "comments": 94,
+        "likes": 12868,
+        "comments": 95,
         "views": null,
-        "engagement": 13047
+        "engagement": 13058
       },
       "search_query": "are they deadass New poster for AVENGERS DOOMSDAY’",
       "search_source": "on-image text",
@@ -287630,6 +287700,13 @@
           383709,
           291,
           null
+        ],
+        [
+          48.66,
+          3.19,
+          353467,
+          292,
+          null
         ]
       ],
       "result_24": {
@@ -287658,13 +287735,13 @@
       },
       "status": "live",
       "last": {
-        "age": 48.2,
-        "score": 3.46,
-        "vscore": 35,
+        "age": 48.7,
+        "score": 3.19,
+        "vscore": 34,
         "likes": null,
-        "comments": 291,
+        "comments": 292,
         "views": null,
-        "engagement": 383709
+        "engagement": 353467
       },
       "search_query": "eee WA 6h an",
       "search_source": "on-image text",
@@ -288451,6 +288528,13 @@
           3621,
           4,
           254382
+        ],
+        [
+          51.53,
+          6.54,
+          3622,
+          4,
+          254635
         ]
       ],
       "result_24": {
@@ -288479,13 +288563,13 @@
       },
       "status": "live",
       "last": {
-        "age": 51.0,
-        "score": 6.55,
+        "age": 51.5,
+        "score": 6.54,
         "vscore": 40,
-        "likes": 3613,
+        "likes": 3614,
         "comments": 4,
-        "views": 254382,
-        "engagement": 3621
+        "views": 254635,
+        "engagement": 3622
       },
       "search_query": "They spent six months drilling through 3 000 tons of rock to",
       "search_source": "on-image text",
@@ -290872,6 +290956,13 @@
           1572,
           90,
           null
+        ],
+        [
+          50.89,
+          8.37,
+          1573,
+          90,
+          null
         ]
       ],
       "result_24": {
@@ -290900,13 +290991,13 @@
       },
       "status": "live",
       "last": {
-        "age": 50.4,
-        "score": 8.41,
+        "age": 50.9,
+        "score": 8.37,
         "vscore": 39,
-        "likes": 1392,
+        "likes": 1393,
         "comments": 90,
         "views": null,
-        "engagement": 1572
+        "engagement": 1573
       },
       "search_query": "A photo from her husband on a business Husband Time for bed",
       "search_source": "on-image text",
@@ -291756,6 +291847,13 @@
           49522,
           386,
           null
+        ],
+        [
+          56.84,
+          1.46,
+          49778,
+          387,
+          null
         ]
       ],
       "result_24": {
@@ -291784,13 +291882,13 @@
       },
       "status": "live",
       "last": {
-        "age": 56.3,
-        "score": 1.47,
-        "vscore": 37,
-        "likes": 48750,
-        "comments": 386,
+        "age": 56.8,
+        "score": 1.46,
+        "vscore": 36,
+        "likes": 49004,
+        "comments": 387,
         "views": null,
-        "engagement": 49522
+        "engagement": 49778
       },
       "search_query": "Facts News A Wendy's manager created a fake employee and quietly pocketed",
       "search_source": "on-image text",
@@ -291815,13 +291913,6 @@
       "peak_tier": "rising",
       "peak_age": 51.6,
       "points": [
-        [
-          1.26,
-          0.07,
-          510,
-          14,
-          null
-        ],
         [
           1.76,
           0.08,
@@ -292654,6 +292745,13 @@
           65133,
           70,
           null
+        ],
+        [
+          58.76,
+          2.12,
+          65369,
+          70,
+          null
         ]
       ],
       "result_24": {
@@ -292682,13 +292780,13 @@
       },
       "status": "live",
       "last": {
-        "age": 58.3,
-        "score": 2.11,
-        "vscore": 45,
-        "likes": 64993,
+        "age": 58.8,
+        "score": 2.12,
+        "vscore": 46,
+        "likes": 65229,
         "comments": 70,
         "views": null,
-        "engagement": 65133
+        "engagement": 65369
       },
       "search_source": "caption",
       "peak_vscore": 63,
@@ -293430,6 +293528,13 @@
           23411,
           93,
           null
+        ],
+        [
+          49.2,
+          0.96,
+          23438,
+          93,
+          null
         ]
       ],
       "result_24": {
@@ -293458,13 +293563,13 @@
       },
       "status": "live",
       "last": {
-        "age": 48.7,
+        "age": 49.2,
         "score": 0.96,
         "vscore": 25,
-        "likes": 23225,
+        "likes": 23252,
         "comments": 93,
         "views": null,
-        "engagement": 23411
+        "engagement": 23438
       },
       "search_query": "nugget ee The first and last photo of my 12 year old",
       "search_source": "on-image text",
@@ -294230,6 +294335,13 @@
           27390,
           161,
           null
+        ],
+        [
+          50.66,
+          1.13,
+          27433,
+          161,
+          null
         ]
       ],
       "result_24": {
@@ -294258,13 +294370,13 @@
       },
       "status": "live",
       "last": {
-        "age": 50.2,
+        "age": 50.7,
         "score": 1.13,
         "vscore": 28,
-        "likes": 27068,
+        "likes": 27111,
         "comments": 161,
         "views": null,
-        "engagement": 27390
+        "engagement": 27433
       },
       "search_query": "After being rejected again and again shelter puppy learns to smile at",
       "search_source": "on-image text",
@@ -295058,6 +295170,13 @@
           27049,
           208,
           null
+        ],
+        [
+          52.34,
+          1.11,
+          27073,
+          208,
+          null
         ]
       ],
       "result_24": {
@@ -295086,13 +295205,13 @@
       },
       "status": "live",
       "last": {
-        "age": 51.8,
+        "age": 52.3,
         "score": 1.11,
         "vscore": 28,
-        "likes": 26633,
+        "likes": 26657,
         "comments": 208,
         "views": null,
-        "engagement": 27049
+        "engagement": 27073
       },
       "search_query": "Artificial intelligence detects breast cancer 5 years before it develops",
       "search_source": "on-image text",
@@ -295900,6 +296019,13 @@
           25204,
           80,
           null
+        ],
+        [
+          53.51,
+          1.04,
+          25263,
+          80,
+          null
         ]
       ],
       "result_24": {
@@ -295928,13 +296054,13 @@
       },
       "status": "live",
       "last": {
-        "age": 53.0,
+        "age": 53.5,
         "score": 1.04,
         "vscore": 26,
-        "likes": 25044,
+        "likes": 25103,
         "comments": 80,
         "views": null,
-        "engagement": 25204
+        "engagement": 25263
       },
       "search_query": "A birdwatching expert found all 60 GTA 6 bird species and gave",
       "search_source": "on-image text",
@@ -296756,6 +296882,13 @@
           28922,
           21,
           null
+        ],
+        [
+          55.16,
+          1.19,
+          28956,
+          21,
+          null
         ]
       ],
       "result_24": {
@@ -296784,13 +296917,13 @@
       },
       "status": "live",
       "last": {
-        "age": 54.7,
+        "age": 55.2,
         "score": 1.19,
         "vscore": 30,
-        "likes": 28880,
+        "likes": 28914,
         "comments": 21,
         "views": null,
-        "engagement": 28922
+        "engagement": 28956
       },
       "search_query": "nugget ans A true predator doesn’t announce its oresence It waits tin",
       "search_source": "on-image text",
@@ -297619,6 +297752,13 @@
           12863,
           184,
           null
+        ],
+        [
+          55.82,
+          0.53,
+          12875,
+          184,
+          null
         ]
       ],
       "result_24": {
@@ -297647,13 +297787,13 @@
       },
       "status": "live",
       "last": {
-        "age": 55.3,
+        "age": 55.8,
         "score": 0.53,
         "vscore": 25,
-        "likes": 12495,
+        "likes": 12507,
         "comments": 184,
         "views": null,
-        "engagement": 12863
+        "engagement": 12875
       },
       "search_query": "A RED DEAD REDEMPTION' movie or TV series might happen Rockstar has",
       "search_source": "on-image text",
@@ -299261,6 +299401,13 @@
           12098,
           87,
           794415
+        ],
+        [
+          46.35,
+          0.54,
+          12107,
+          87,
+          796090
         ]
       ],
       "result_24": {
@@ -299278,13 +299425,13 @@
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 45.8,
+        "age": 46.3,
         "score": 0.54,
         "vscore": 25,
         "likes": null,
         "comments": 87,
-        "views": 794415,
-        "engagement": 12098
+        "views": 796090,
+        "engagement": 12107
       },
       "search_query": "This advert on GTA 6 is",
       "search_source": "on-image text",
@@ -300078,6 +300225,13 @@
           25759,
           352,
           null
+        ],
+        [
+          53.01,
+          1.06,
+          25849,
+          352,
+          null
         ]
       ],
       "result_24": {
@@ -300106,13 +300260,13 @@
       },
       "status": "live",
       "last": {
-        "age": 52.5,
+        "age": 53.0,
         "score": 1.06,
         "vscore": 27,
-        "likes": 25055,
+        "likes": 25145,
         "comments": 352,
         "views": null,
-        "engagement": 25759
+        "engagement": 25849
       },
       "search_query": "Kieran Culkin is reportedly set to return alongside his brother Macaulay Culkin",
       "search_source": "on-image text",
@@ -300794,6 +300948,13 @@
           185153,
           168,
           1032271
+        ],
+        [
+          45.06,
+          3.88,
+          159042,
+          168,
+          1034104
         ]
       ],
       "result_24": {
@@ -300811,13 +300972,13 @@
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 44.6,
-        "score": 4.46,
-        "vscore": 65,
+        "age": 45.1,
+        "score": 3.88,
+        "vscore": 60,
         "likes": null,
         "comments": 168,
-        "views": 1032271,
-        "engagement": 185153
+        "views": 1034104,
+        "engagement": 159042
       },
       "search_query": "Still confused at how Christopher Nolan managed to hide a camera in",
       "search_source": "on-image text",
@@ -300838,9 +300999,9 @@
       "first_flag_age": 12.2,
       "first_tier": "rising",
       "flag_reason": "speed",
-      "peak_score": 115.06,
+      "peak_score": 115.44,
       "peak_tier": "viral",
-      "peak_age": 53.2,
+      "peak_age": 53.7,
       "points": [
         [
           0.23,
@@ -301618,6 +301779,13 @@
           240886,
           1613,
           null
+        ],
+        [
+          53.74,
+          115.44,
+          242821,
+          1624,
+          null
         ]
       ],
       "result_24": {
@@ -301646,13 +301814,13 @@
       },
       "status": "live",
       "last": {
-        "age": 53.2,
-        "score": 115.06,
+        "age": 53.7,
+        "score": 115.44,
         "vscore": 88,
-        "likes": 237660,
-        "comments": 1613,
+        "likes": 239573,
+        "comments": 1624,
         "views": null,
-        "engagement": 240886
+        "engagement": 242821
       },
       "search_query": "rai imstillculture patagonia spring catalog ad from 1995",
       "search_source": "on-image text",
@@ -303983,6 +304151,13 @@
           49277,
           121,
           null
+        ],
+        [
+          50.72,
+          1.6,
+          49325,
+          121,
+          null
         ]
       ],
       "result_24": {
@@ -304011,13 +304186,13 @@
       },
       "status": "live",
       "last": {
-        "age": 50.2,
+        "age": 50.7,
         "score": 1.6,
         "vscore": 38,
-        "likes": 49035,
+        "likes": 49083,
         "comments": 121,
         "views": null,
-        "engagement": 49277
+        "engagement": 49325
       },
       "search_query": "happy thanksgiving :D",
       "search_source": "caption",
@@ -304042,13 +304217,6 @@
       "peak_tier": "rising",
       "peak_age": 37.5,
       "points": [
-        [
-          1.04,
-          0.06,
-          588,
-          1,
-          null
-        ],
         [
           1.53,
           0.53,
@@ -304881,6 +305049,13 @@
           127488,
           625,
           null
+        ],
+        [
+          58.04,
+          2.28,
+          127894,
+          626,
+          null
         ]
       ],
       "result_24": {
@@ -304909,13 +305084,13 @@
       },
       "status": "live",
       "last": {
-        "age": 57.5,
+        "age": 58.0,
         "score": 2.28,
-        "vscore": 47,
-        "likes": 126238,
-        "comments": 625,
+        "vscore": 48,
+        "likes": 126642,
+        "comments": 626,
         "views": null,
-        "engagement": 127488
+        "engagement": 127894
       },
       "search_query": "Ariana Grande and Ricky Alvarez are reportedly discussing marriage",
       "search_source": "on-image text",
@@ -305548,6 +305723,13 @@
           3884,
           292,
           null
+        ],
+        [
+          42.27,
+          1.29,
+          3890,
+          292,
+          null
         ]
       ],
       "result_24": {
@@ -305565,13 +305747,13 @@
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 41.8,
+        "age": 42.3,
         "score": 1.29,
         "vscore": 21,
-        "likes": 3300,
+        "likes": 3306,
         "comments": 292,
         "views": null,
-        "engagement": 3884
+        "engagement": 3890
       },
       "search_query": "It took me over 40 seconds to understand this picture TOES VaNwS",
       "search_source": "on-image text",
@@ -306379,6 +306561,13 @@
           53398,
           54,
           null
+        ],
+        [
+          52.51,
+          1.74,
+          53616,
+          54,
+          null
         ]
       ],
       "result_24": {
@@ -306407,13 +306596,13 @@
       },
       "status": "live",
       "last": {
-        "age": 52.0,
-        "score": 1.73,
+        "age": 52.5,
+        "score": 1.74,
         "vscore": 40,
-        "likes": 53290,
+        "likes": 53508,
         "comments": 54,
         "views": null,
-        "engagement": 53398
+        "engagement": 53616
       },
       "search_query": "PRA aS 8 feta ok ue ron 3 nat",
       "search_source": "on-image text",
@@ -307179,6 +307368,13 @@
           99251,
           886,
           null
+        ],
+        [
+          49.96,
+          2.94,
+          100214,
+          892,
+          null
         ]
       ],
       "result_24": {
@@ -307207,13 +307403,13 @@
       },
       "status": "live",
       "last": {
-        "age": 49.5,
-        "score": 2.95,
+        "age": 50.0,
+        "score": 2.94,
         "vscore": 62,
-        "likes": 97479,
-        "comments": 886,
+        "likes": 98430,
+        "comments": 892,
         "views": null,
-        "engagement": 99251
+        "engagement": 100214
       },
       "search_query": "US intelligence finds no evidence that Alice Huang was a Chinese spy",
       "search_source": "on-image text",
@@ -308028,6 +308224,13 @@
           38485,
           110,
           null
+        ],
+        [
+          53.88,
+          1.13,
+          38560,
+          110,
+          null
         ]
       ],
       "result_24": {
@@ -308056,13 +308259,13 @@
       },
       "status": "live",
       "last": {
-        "age": 53.4,
-        "score": 1.14,
-        "vscore": 29,
-        "likes": 38265,
+        "age": 53.9,
+        "score": 1.13,
+        "vscore": 28,
+        "likes": 38340,
         "comments": 110,
         "views": null,
-        "engagement": 38485
+        "engagement": 38560
       },
       "search_query": "Facts News UBC student Tim Chen found it cheaper to live with",
       "search_source": "on-image text",
@@ -308898,6 +309101,13 @@
           29013,
           387,
           null
+        ],
+        [
+          56.78,
+          2.3,
+          29181,
+          387,
+          null
         ]
       ],
       "result_24": {
@@ -308926,13 +309136,13 @@
       },
       "status": "live",
       "last": {
-        "age": 56.3,
-        "score": 2.29,
-        "vscore": 53,
-        "likes": 28239,
+        "age": 56.8,
+        "score": 2.3,
+        "vscore": 52,
+        "likes": 28407,
         "comments": 387,
         "views": null,
-        "engagement": 29013
+        "engagement": 29181
       },
       "search_query": "fact thesis Chef loses 293 pounds ina year after his friend texted",
       "search_source": "on-image text",
@@ -308953,9 +309163,9 @@
       "first_flag_age": 18.8,
       "first_tier": "rising",
       "flag_reason": "speed",
-      "peak_score": 15.38,
+      "peak_score": 15.76,
       "peak_tier": "viral",
-      "peak_age": 53.3,
+      "peak_age": 53.8,
       "points": [
         [
           0.34,
@@ -309733,6 +309943,13 @@
           194446,
           553,
           null
+        ],
+        [
+          53.84,
+          15.76,
+          199692,
+          567,
+          null
         ]
       ],
       "result_24": {
@@ -309761,13 +309978,13 @@
       },
       "status": "live",
       "last": {
-        "age": 53.3,
-        "score": 15.38,
+        "age": 53.8,
+        "score": 15.76,
         "vscore": 86,
-        "likes": 193340,
-        "comments": 553,
+        "likes": 198558,
+        "comments": 567,
         "views": null,
-        "engagement": 194446
+        "engagement": 199692
       },
       "search_query": "fact thesis Nancy Wheeler Caacan 4 Caacan",
       "search_source": "on-image text",
@@ -310617,6 +310834,13 @@
           25011,
           399,
           null
+        ],
+        [
+          57.74,
+          2.0,
+          25319,
+          406,
+          null
         ]
       ],
       "result_24": {
@@ -310645,13 +310869,13 @@
       },
       "status": "live",
       "last": {
-        "age": 57.2,
-        "score": 1.98,
-        "vscore": 52,
-        "likes": 24213,
-        "comments": 399,
+        "age": 57.7,
+        "score": 2.0,
+        "vscore": 53,
+        "likes": 24507,
+        "comments": 406,
         "views": null,
-        "engagement": 25011
+        "engagement": 25319
       },
       "search_query": "Ee Facts fact thesis Ashton Kutcher's investments since 2009",
       "search_source": "on-image text",
@@ -312217,6 +312441,13 @@
           13884,
           83,
           null
+        ],
+        [
+          52.78,
+          1.1,
+          13917,
+          83,
+          null
         ]
       ],
       "result_24": {
@@ -312245,13 +312476,13 @@
       },
       "status": "live",
       "last": {
-        "age": 52.3,
+        "age": 52.8,
         "score": 1.1,
         "vscore": 28,
-        "likes": 13718,
+        "likes": 13751,
         "comments": 83,
         "views": null,
-        "engagement": 13884
+        "engagement": 13917
       },
       "search_query": "Amanda Seyfried responds to Variety’s list of actresses who could play the",
       "search_source": "on-image text",
@@ -312272,9 +312503,9 @@
       "first_flag_age": 21.3,
       "first_tier": "rising",
       "flag_reason": "speed",
-      "peak_score": 6.32,
+      "peak_score": 6.35,
       "peak_tier": "viral",
-      "peak_age": 47.6,
+      "peak_age": 53.8,
       "points": [
         [
           0.27,
@@ -313073,6 +313304,13 @@
           40592,
           70,
           null
+        ],
+        [
+          53.77,
+          6.35,
+          40664,
+          70,
+          null
         ]
       ],
       "result_24": {
@@ -313101,13 +313339,13 @@
       },
       "status": "live",
       "last": {
-        "age": 53.3,
-        "score": 4.1,
-        "vscore": 62,
-        "likes": 40452,
+        "age": 53.8,
+        "score": 6.35,
+        "vscore": 70,
+        "likes": 40524,
         "comments": 70,
         "views": null,
-        "engagement": 40592
+        "engagement": 40664
       },
       "search_query": "Six friends recreated a photo they took together 48 years ago Nearly",
       "search_source": "on-image text",
@@ -313936,6 +314174,13 @@
           33532,
           127,
           null
+        ],
+        [
+          55.04,
+          1.09,
+          33585,
+          127,
+          null
         ]
       ],
       "result_24": {
@@ -313964,13 +314209,13 @@
       },
       "status": "live",
       "last": {
-        "age": 54.5,
+        "age": 55.0,
         "score": 1.09,
         "vscore": 27,
-        "likes": 33278,
+        "likes": 33331,
         "comments": 127,
         "views": null,
-        "engagement": 33532
+        "engagement": 33585
       },
       "search_query": "steph mccann steph mcca banks email like Ummmmm we",
       "search_source": "on-image text",
@@ -314631,6 +314876,13 @@
           164213,
           149,
           199575
+        ],
+        [
+          44.42,
+          1.27,
+          141055,
+          149,
+          200190
         ]
       ],
       "result_24": {
@@ -314648,13 +314900,13 @@
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 43.9,
-        "score": 1.48,
-        "vscore": 24,
+        "age": 44.4,
+        "score": 1.27,
+        "vscore": 21,
         "likes": null,
         "comments": 149,
-        "views": 199575,
-        "engagement": 164213
+        "views": 200190,
+        "engagement": 141055
       },
       "search_query": "will NEVER skip a Tom Hiddleston dancing video",
       "search_source": "on-image text",
@@ -315476,6 +315728,13 @@
           3001,
           279,
           null
+        ],
+        [
+          55.82,
+          1.0,
+          3004,
+          279,
+          null
         ]
       ],
       "result_24": {
@@ -315504,13 +315763,13 @@
       },
       "status": "live",
       "last": {
-        "age": 55.3,
+        "age": 55.8,
         "score": 1.0,
         "vscore": 13,
-        "likes": 2443,
+        "likes": 2446,
         "comments": 279,
         "views": null,
-        "engagement": 3001
+        "engagement": 3004
       },
       "search_query": "Every A24 movie I've watched ranked from PEAK to NEVER AGAIN oan",
       "search_source": "on-image text",
@@ -316692,6 +316951,13 @@
           50309,
           376,
           2218015
+        ],
+        [
+          36.58,
+          1.86,
+          50359,
+          376,
+          2220767
         ]
       ],
       "result_24": {
@@ -316709,13 +316975,13 @@
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 36.1,
+        "age": 36.6,
         "score": 1.86,
         "vscore": 42,
-        "likes": 49557,
+        "likes": 49607,
         "comments": 376,
-        "views": 2218015,
-        "engagement": 50309
+        "views": 2220767,
+        "engagement": 50359
       },
       "search_query": "Bro has no idea that he’s their best chance against Dr",
       "search_source": "on-image text",
@@ -317453,6 +317719,13 @@
           22750,
           239,
           null
+        ],
+        [
+          49.12,
+          0.94,
+          22836,
+          239,
+          null
         ]
       ],
       "result_24": {
@@ -317481,13 +317754,13 @@
       },
       "status": "live",
       "last": {
-        "age": 48.6,
+        "age": 49.1,
         "score": 0.94,
         "vscore": 25,
-        "likes": 22272,
+        "likes": 22358,
         "comments": 239,
         "views": null,
-        "engagement": 22750
+        "engagement": 22836
       },
       "search_query": "Disney is reportedly developing a direct sequel to MONSTERS INC ’ with",
       "search_source": "on-image text",
@@ -318738,6 +319011,13 @@
           34508,
           73,
           null
+        ],
+        [
+          30.57,
+          1.42,
+          34616,
+          73,
+          null
         ]
       ],
       "result_24": {
@@ -318755,13 +319035,13 @@
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 30.1,
+        "age": 30.6,
         "score": 1.42,
         "vscore": 34,
-        "likes": 34362,
+        "likes": 34470,
         "comments": 73,
         "views": null,
-        "engagement": 34508
+        "engagement": 34616
       },
       "search_query": "Woman gets proposed to under the northern lights in Iceland",
       "search_source": "on-image text",
@@ -319233,6 +319513,13 @@
           6884,
           68,
           null
+        ],
+        [
+          31.21,
+          0.28,
+          6902,
+          68,
+          null
         ]
       ],
       "result_24": {
@@ -319250,13 +319537,13 @@
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 30.7,
+        "age": 31.2,
         "score": 0.28,
         "vscore": 21,
-        "likes": 6748,
+        "likes": 6766,
         "comments": 68,
         "views": null,
-        "engagement": 6884
+        "engagement": 6902
       },
       "search_query": "I'm tired of minimalism destroying everything Why would want my home to",
       "search_source": "on-image text",
@@ -319994,6 +320281,13 @@
           2781,
           20,
           449893
+        ],
+        [
+          47.87,
+          0.31,
+          2783,
+          20,
+          450471
         ]
       ],
       "result_24": {
@@ -320011,13 +320305,13 @@
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 47.4,
+        "age": 47.9,
         "score": 0.31,
         "vscore": 24,
         "likes": null,
         "comments": 20,
-        "views": 449893,
-        "engagement": 2781
+        "views": 450471,
+        "engagement": 2783
       },
       "search_query": "Don’t mention it",
       "search_source": "on-image text",
@@ -320790,6 +321084,13 @@
           34198,
           165,
           null
+        ],
+        [
+          50.42,
+          1.35,
+          34219,
+          165,
+          null
         ]
       ],
       "result_24": {
@@ -320818,13 +321119,13 @@
       },
       "status": "live",
       "last": {
-        "age": 49.9,
+        "age": 50.4,
         "score": 1.35,
         "vscore": 14,
         "likes": null,
         "comments": 165,
         "views": null,
-        "engagement": 34198
+        "engagement": 34219
       },
       "search_query": "remember when demi lovato QD romere eee errr Sponsored 0 SELFMADE cam",
       "search_source": "on-image text",
@@ -320845,9 +321146,9 @@
       "first_flag_age": 3.8,
       "first_tier": "rising",
       "flag_reason": "score",
-      "peak_score": 3.82,
+      "peak_score": 3.83,
       "peak_tier": "rising",
-      "peak_age": 32.3,
+      "peak_age": 32.8,
       "points": [
         [
           0.31,
@@ -321317,6 +321618,13 @@
           14206,
           55,
           null
+        ],
+        [
+          32.81,
+          3.83,
+          14259,
+          56,
+          null
         ]
       ],
       "result_24": {
@@ -321334,13 +321642,13 @@
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 32.3,
-        "score": 3.82,
-        "vscore": 66,
-        "likes": 14096,
-        "comments": 55,
+        "age": 32.8,
+        "score": 3.83,
+        "vscore": 63,
+        "likes": 14147,
+        "comments": 56,
         "views": null,
-        "engagement": 14206
+        "engagement": 14259
       },
       "search_query": "ra Sourabh hay xzx SUpknot Forget the missions for a second Go",
       "search_source": "on-image text",
@@ -321361,9 +321669,9 @@
       "first_flag_age": 7.4,
       "first_tier": "rising",
       "flag_reason": "score",
-      "peak_score": 14.63,
+      "peak_score": 14.79,
       "peak_tier": "viral",
-      "peak_age": 35.1,
+      "peak_age": 35.6,
       "points": [
         [
           0.11,
@@ -321889,6 +322197,13 @@
           11401,
           65,
           null
+        ],
+        [
+          35.62,
+          14.79,
+          11529,
+          67,
+          null
         ]
       ],
       "result_24": {
@@ -321906,19 +322221,19 @@
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 35.1,
-        "score": 14.63,
-        "vscore": 94,
-        "likes": 11271,
-        "comments": 65,
+        "age": 35.6,
+        "score": 14.79,
+        "vscore": 95,
+        "likes": 11395,
+        "comments": 67,
         "views": null,
-        "engagement": 11401
+        "engagement": 11529
       },
       "search_query": "Celebrity News Entertainment Inde Navarrette might just be the finest actress",
       "search_source": "on-image text",
       "x_search_url": "https://x.com/search?q=Celebrity+News+Entertainment+Inde+Navarrette+might+just+be+the+finest+actress&src=typed_query",
       "x_search_latest_url": "https://x.com/search?q=Celebrity+News+Entertainment+Inde+Navarrette+might+just+be+the+finest+actress&src=typed_query&f=live",
-      "peak_vscore": 94,
+      "peak_vscore": 95,
       "thumb": "thumbs/17999879448112403.jpg"
     },
     "17921622558468695": {
@@ -322349,6 +322664,13 @@
           14759,
           59,
           584396
+        ],
+        [
+          29.19,
+          2.3,
+          14782,
+          59,
+          585513
         ]
       ],
       "result_24": {
@@ -322366,13 +322688,13 @@
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 28.7,
+        "age": 29.2,
         "score": 2.3,
         "vscore": 47,
-        "likes": 14641,
+        "likes": 14664,
         "comments": 59,
-        "views": 584396,
-        "engagement": 14759
+        "views": 585513,
+        "engagement": 14782
       },
       "search_query": "Stake com Tom Brady patted Erin Andrews on the knee remembered he",
       "search_source": "on-image text",
@@ -323089,6 +323411,13 @@
           17634,
           16,
           393141
+        ],
+        [
+          47.48,
+          1.48,
+          15147,
+          16,
+          393969
         ]
       ],
       "result_24": {
@@ -323106,13 +323435,13 @@
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 47.0,
-        "score": 1.7,
-        "vscore": 36,
+        "age": 47.5,
+        "score": 1.48,
+        "vscore": 32,
         "likes": null,
         "comments": 16,
-        "views": 393141,
-        "engagement": 17634
+        "views": 393969,
+        "engagement": 15147
       },
       "search_query": "NEVER tell a woman her shoes are from last season",
       "search_source": "on-image text",
@@ -323626,6 +323955,13 @@
           62196,
           34,
           null
+        ],
+        [
+          33.76,
+          2.03,
+          62588,
+          34,
+          null
         ]
       ],
       "result_24": {
@@ -323643,13 +323979,13 @@
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 33.3,
-        "score": 2.02,
-        "vscore": 49,
-        "likes": 62128,
+        "age": 33.8,
+        "score": 2.03,
+        "vscore": 47,
+        "likes": 62520,
         "comments": 34,
         "views": null,
-        "engagement": 62196
+        "engagement": 62588
       },
       "search_query": "A true predator doesn’t announce its presence It waits in silence CET",
       "search_source": "on-image text",
@@ -324072,6 +324408,13 @@
           98973,
           464,
           null
+        ],
+        [
+          28.03,
+          4.12,
+          100417,
+          469,
+          null
         ]
       ],
       "result_24": {
@@ -324089,13 +324432,13 @@
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 27.5,
-        "score": 4.07,
-        "vscore": 76,
-        "likes": 98045,
-        "comments": 464,
+        "age": 28.0,
+        "score": 4.12,
+        "vscore": 75,
+        "likes": 99479,
+        "comments": 469,
         "views": null,
-        "engagement": 98973
+        "engagement": 100417
       },
       "search_query": "Patagonia spring catalog ad from 1995",
       "search_source": "on-image text",
@@ -324532,6 +324875,13 @@
           14652,
           27,
           null
+        ],
+        [
+          29.01,
+          0.6,
+          14700,
+          27,
+          null
         ]
       ],
       "result_24": {
@@ -324549,13 +324899,13 @@
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 28.5,
+        "age": 29.0,
         "score": 0.6,
         "vscore": 25,
-        "likes": 14598,
+        "likes": 14646,
         "comments": 27,
         "views": null,
-        "engagement": 14652
+        "engagement": 14700
       },
       "search_query": "A little monkey goes viral after climbing onto a Sun Wukong cosplayer",
       "search_source": "on-image text",
@@ -324985,6 +325335,13 @@
           9025,
           102,
           null
+        ],
+        [
+          28.69,
+          0.37,
+          9053,
+          102,
+          null
         ]
       ],
       "result_24": {
@@ -325002,13 +325359,13 @@
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 28.2,
+        "age": 28.7,
         "score": 0.37,
         "vscore": 24,
-        "likes": 8821,
+        "likes": 8849,
         "comments": 102,
         "views": null,
-        "engagement": 9025
+        "engagement": 9053
       },
       "search_query": "He cheated so she turned his 800 Chrome Hearts hoodies into crop",
       "search_source": "on-image text",
@@ -325029,9 +325386,9 @@
       "first_flag_age": 10.8,
       "first_tier": "rising",
       "flag_reason": "score",
-      "peak_score": 17.34,
+      "peak_score": 17.47,
       "peak_tier": "viral",
-      "peak_age": 36.3,
+      "peak_age": 36.8,
       "points": [
         [
           0.02,
@@ -325571,6 +325928,13 @@
           13518,
           23,
           null
+        ],
+        [
+          36.77,
+          17.47,
+          13619,
+          23,
+          null
         ]
       ],
       "result_24": {
@@ -325588,13 +325952,13 @@
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 36.3,
-        "score": 17.34,
-        "vscore": 96,
-        "likes": 13472,
+        "age": 36.8,
+        "score": 17.47,
+        "vscore": 95,
+        "likes": 13573,
         "comments": 23,
         "views": null,
-        "engagement": 13518
+        "engagement": 13619
       },
       "search_query": "Sy Celebrity News Entertainment ae hotvecalstodcy",
       "search_source": "on-image text",
@@ -325617,7 +325981,7 @@
       "flag_reason": "speed",
       "peak_score": 0.88,
       "peak_tier": "rising",
-      "peak_age": 49.4,
+      "peak_age": 49.9,
       "points": [
         [
           0.14,
@@ -326346,6 +326710,13 @@
           21273,
           12,
           null
+        ],
+        [
+          49.89,
+          0.88,
+          21504,
+          12,
+          null
         ]
       ],
       "result_24": {
@@ -326374,13 +326745,13 @@
       },
       "status": "live",
       "last": {
-        "age": 49.4,
+        "age": 49.9,
         "score": 0.88,
         "vscore": 27,
-        "likes": 21249,
+        "likes": 21480,
         "comments": 12,
         "views": null,
-        "engagement": 21273
+        "engagement": 21504
       },
       "search_query": "adore the fact we get Cinderella movies where a stepsister gets a",
       "search_source": "on-image text",
@@ -327020,6 +327391,13 @@
           16727,
           887,
           null
+        ],
+        [
+          41.9,
+          1.25,
+          16903,
+          890,
+          null
         ]
       ],
       "result_24": {
@@ -327037,13 +327415,13 @@
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 41.4,
-        "score": 1.56,
-        "vscore": 39,
-        "likes": 14953,
-        "comments": 887,
+        "age": 41.9,
+        "score": 1.25,
+        "vscore": 34,
+        "likes": 15123,
+        "comments": 890,
         "views": null,
-        "engagement": 16727
+        "engagement": 16903
       },
       "search_query": "which mister supranational contestant would you date",
       "search_source": "on-image text",
@@ -327438,6 +327816,13 @@
           66107,
           339,
           null
+        ],
+        [
+          25.9,
+          2.73,
+          66466,
+          341,
+          null
         ]
       ],
       "result_24": {
@@ -327455,13 +327840,13 @@
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 25.4,
-        "score": 2.72,
-        "vscore": 56,
-        "likes": 65429,
-        "comments": 339,
+        "age": 25.9,
+        "score": 2.73,
+        "vscore": 55,
+        "likes": 65784,
+        "comments": 341,
         "views": null,
-        "engagement": 66107
+        "engagement": 66466
       },
       "search_query": "Op Nugget Cher in her 70s and Cher in the 70s",
       "search_source": "on-image text",
@@ -327870,6 +328255,13 @@
           34923,
           88,
           null
+        ],
+        [
+          26.92,
+          1.45,
+          35249,
+          89,
+          null
         ]
       ],
       "result_24": {
@@ -327887,13 +328279,13 @@
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 26.4,
-        "score": 1.44,
-        "vscore": 39,
-        "likes": 34747,
-        "comments": 88,
+        "age": 26.9,
+        "score": 1.45,
+        "vscore": 37,
+        "likes": 35071,
+        "comments": 89,
         "views": null,
-        "engagement": 34923
+        "engagement": 35249
       },
       "search_query": "I’m so broke this year told my kids Santa passed away eh",
       "search_source": "on-image text",
@@ -328309,6 +328701,13 @@
           12204,
           619,
           1398131
+        ],
+        [
+          27.0,
+          3.56,
+          12246,
+          621,
+          1402235
         ]
       ],
       "result_24": {
@@ -328326,13 +328725,13 @@
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 26.5,
-        "score": 3.55,
-        "vscore": 61,
-        "likes": 10966,
-        "comments": 619,
-        "views": 1398131,
-        "engagement": 12204
+        "age": 27.0,
+        "score": 3.56,
+        "vscore": 59,
+        "likes": 11004,
+        "comments": 621,
+        "views": 1402235,
+        "engagement": 12246
       },
       "search_query": "VAVADA TOP Crypto and Sport CODE HONEY She caught her man cheating",
       "search_source": "on-image text",
@@ -328741,6 +329140,13 @@
           11262,
           77,
           593953
+        ],
+        [
+          26.77,
+          2.34,
+          11314,
+          77,
+          596553
         ]
       ],
       "result_24": {
@@ -328758,13 +329164,13 @@
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 26.3,
+        "age": 26.8,
         "score": 2.34,
         "vscore": 48,
-        "likes": 11108,
+        "likes": 11160,
         "comments": 77,
-        "views": 593953,
-        "engagement": 11262
+        "views": 596553,
+        "engagement": 11314
       },
       "search_query": "Stake com Wonder if anyone ever realized how deep this scene from",
       "search_source": "on-image text",
@@ -329292,6 +329698,13 @@
           39022,
           47,
           null
+        ],
+        [
+          34.76,
+          1.27,
+          39264,
+          47,
+          null
         ]
       ],
       "result_24": {
@@ -329309,13 +329722,13 @@
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 34.3,
+        "age": 34.8,
         "score": 1.27,
         "vscore": 31,
-        "likes": 38928,
+        "likes": 39170,
         "comments": 47,
         "views": null,
-        "engagement": 39022
+        "engagement": 39264
       },
       "search_query": "eo Wh Paes",
       "search_source": "on-image text",
@@ -329787,6 +330200,13 @@
           7681,
           29,
           null
+        ],
+        [
+          31.09,
+          23.61,
+          7721,
+          29,
+          null
         ]
       ],
       "result_24": {
@@ -329804,13 +330224,13 @@
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 30.6,
-        "score": 23.49,
-        "vscore": 70,
-        "likes": 7623,
+        "age": 31.1,
+        "score": 23.61,
+        "vscore": 69,
+        "likes": 7663,
         "comments": 29,
         "views": null,
-        "engagement": 7681
+        "engagement": 7721
       },
       "search_query": "why does the gta6 map kinda look like peter",
       "search_source": "on-image text",
@@ -330366,6 +330786,13 @@
           68421,
           191,
           null
+        ],
+        [
+          36.65,
+          2.05,
+          69706,
+          197,
+          null
         ]
       ],
       "result_24": {
@@ -330383,13 +330810,13 @@
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 36.2,
-        "score": 2.03,
-        "vscore": 56,
-        "likes": 68039,
-        "comments": 191,
+        "age": 36.7,
+        "score": 2.05,
+        "vscore": 55,
+        "likes": 69312,
+        "comments": 197,
         "views": null,
-        "engagement": 68421
+        "engagement": 69706
       },
       "search_query": "Facts News A mother with her 8 sons who all served in",
       "search_source": "on-image text",
@@ -330833,6 +331260,13 @@
           2641,
           13,
           null
+        ],
+        [
+          29.85,
+          4.52,
+          2645,
+          13,
+          null
         ]
       ],
       "result_24": {
@@ -330850,13 +331284,13 @@
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 29.4,
-        "score": 4.51,
+        "age": 29.9,
+        "score": 4.52,
         "vscore": 42,
-        "likes": 2615,
+        "likes": 2619,
         "comments": 13,
         "views": null,
-        "engagement": 2641
+        "engagement": 2645
       },
       "search_query": "Kylie Jenner was spotted having a quiet pool day with her son",
       "search_source": "on-image text",
@@ -331286,6 +331720,13 @@
           61718,
           56,
           429325
+        ],
+        [
+          28.46,
+          1.62,
+          54907,
+          58,
+          431175
         ]
       ],
       "result_24": {
@@ -331303,13 +331744,13 @@
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 28.0,
-        "score": 1.85,
-        "vscore": 39,
+        "age": 28.5,
+        "score": 1.62,
+        "vscore": 36,
         "likes": null,
-        "comments": 56,
-        "views": 429325,
-        "engagement": 61718
+        "comments": 58,
+        "views": 431175,
+        "engagement": 54907
       },
       "search_query": "Me when the zombie apocalypse happens",
       "search_source": "on-image text",
@@ -331718,6 +332159,13 @@
           6026,
           31,
           null
+        ],
+        [
+          26.52,
+          4.12,
+          6040,
+          31,
+          null
         ]
       ],
       "result_24": {
@@ -331735,13 +332183,13 @@
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 26.0,
+        "age": 26.5,
         "score": 4.12,
-        "vscore": 58,
-        "likes": 5964,
+        "vscore": 53,
+        "likes": 5978,
         "comments": 31,
         "views": null,
-        "engagement": 6026
+        "engagement": 6040
       },
       "search_query": "e Ethan Moreno o's ethan moreno779 Forget the missions for a second",
       "search_source": "on-image text",
@@ -332164,6 +332612,13 @@
           101393,
           92,
           378845
+        ],
+        [
+          27.51,
+          1.43,
+          87094,
+          92,
+          381163
         ]
       ],
       "result_24": {
@@ -332181,13 +332636,13 @@
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 27.0,
-        "score": 1.64,
-        "vscore": 35,
+        "age": 27.5,
+        "score": 1.43,
+        "vscore": 31,
         "likes": null,
         "comments": 92,
-        "views": 378845,
-        "engagement": 101393
+        "views": 381163,
+        "engagement": 87094
       },
       "search_query": "How it feels when your social battery is drained and you see",
       "search_source": "on-image text",
@@ -332540,19 +332995,26 @@
           9408,
           101,
           null
+        ],
+        [
+          23.05,
+          5.14,
+          9461,
+          101,
+          null
         ]
       ],
       "result_24": null,
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 22.5,
-        "score": 5.13,
-        "vscore": 75,
-        "likes": 9206,
+        "age": 23.1,
+        "score": 5.14,
+        "vscore": 72,
+        "likes": 9259,
         "comments": 101,
         "views": null,
-        "engagement": 9408
+        "engagement": 9461
       },
       "search_query": "ROCKSTAR GAMES has reportedly begun issuing permanent online account bans to GTA",
       "search_source": "on-image text",
@@ -333010,6 +333472,13 @@
           57309,
           52,
           285147
+        ],
+        [
+          30.26,
+          1.08,
+          49227,
+          52,
+          286360
         ]
       ],
       "result_24": {
@@ -333027,13 +333496,13 @@
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 29.8,
-        "score": 1.23,
-        "vscore": 24,
+        "age": 30.3,
+        "score": 1.08,
+        "vscore": 21,
         "likes": null,
         "comments": 52,
-        "views": 285147,
-        "engagement": 57309
+        "views": 286360,
+        "engagement": 49227
       },
       "search_query": "Chris Evans being a perfect gentleman",
       "search_source": "on-image text",
@@ -333054,9 +333523,9 @@
       "first_flag_age": 6.9,
       "first_tier": "rising",
       "flag_reason": "score",
-      "peak_score": 3.13,
+      "peak_score": 3.14,
       "peak_tier": "rising",
-      "peak_age": 26.9,
+      "peak_age": 27.4,
       "points": [
         [
           0.46,
@@ -333449,6 +333918,13 @@
           35558,
           493,
           null
+        ],
+        [
+          27.39,
+          3.14,
+          35710,
+          494,
+          null
         ]
       ],
       "result_24": {
@@ -333466,13 +333942,13 @@
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 26.9,
-        "score": 3.13,
-        "vscore": 57,
-        "likes": 34572,
-        "comments": 493,
+        "age": 27.4,
+        "score": 3.14,
+        "vscore": 58,
+        "likes": 34722,
+        "comments": 494,
         "views": null,
-        "engagement": 35558
+        "engagement": 35710
       },
       "search_query": "That explains why I’m driving like shit It’s real LMAOOO foh Rocketar",
       "search_source": "on-image text",
@@ -333493,9 +333969,9 @@
       "first_flag_age": 10.8,
       "first_tier": "viral",
       "flag_reason": "score",
-      "peak_score": 8.2,
+      "peak_score": 8.23,
       "peak_tier": "viral",
-      "peak_age": 29.8,
+      "peak_age": 30.3,
       "points": [
         [
           0.02,
@@ -333930,6 +334406,13 @@
           6393,
           421,
           null
+        ],
+        [
+          30.27,
+          8.23,
+          6416,
+          421,
+          null
         ]
       ],
       "result_24": {
@@ -333947,13 +334430,13 @@
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 29.8,
-        "score": 8.2,
-        "vscore": 72,
-        "likes": 5551,
+        "age": 30.3,
+        "score": 8.23,
+        "vscore": 69,
+        "likes": 5574,
         "comments": 421,
         "views": null,
-        "engagement": 6393
+        "engagement": 6416
       },
       "search_query": "Celebrity News Entertainment Choose One Inde Navarrette or Dafne Keen",
       "search_source": "on-image text",
@@ -334472,6 +334955,13 @@
           74280,
           191,
           null
+        ],
+        [
+          42.23,
+          10.05,
+          74917,
+          193,
+          null
         ]
       ],
       "result_24": {
@@ -334489,13 +334979,13 @@
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 41.7,
-        "score": 10.12,
+        "age": 42.2,
+        "score": 10.05,
         "vscore": 85,
-        "likes": 73898,
-        "comments": 191,
+        "likes": 74531,
+        "comments": 193,
         "views": null,
-        "engagement": 74280
+        "engagement": 74917
       },
       "search_query": "Zombie Kenny might actually be the coolest version of him we’ve ever",
       "search_source": "on-image text",
@@ -334764,19 +335254,26 @@
           9983,
           560,
           null
+        ],
+        [
+          17.39,
+          3.96,
+          10112,
+          565,
+          null
         ]
       ],
       "result_24": null,
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 16.9,
-        "score": 3.97,
-        "vscore": 63,
-        "likes": 8863,
-        "comments": 560,
+        "age": 17.4,
+        "score": 3.96,
+        "vscore": 61,
+        "likes": 8982,
+        "comments": 565,
         "views": null,
-        "engagement": 9983
+        "engagement": 10112
       },
       "search_query": "YE RisHi GTA characters ranked from GOAT to",
       "search_source": "on-image text",
@@ -335325,6 +335822,13 @@
           45445,
           402,
           null
+        ],
+        [
+          35.71,
+          3.42,
+          46044,
+          404,
+          null
         ]
       ],
       "result_24": {
@@ -335342,13 +335846,13 @@
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 35.2,
-        "score": 4.25,
-        "vscore": 64,
-        "likes": 44641,
-        "comments": 402,
+        "age": 35.7,
+        "score": 3.42,
+        "vscore": 69,
+        "likes": 45236,
+        "comments": 404,
         "views": null,
-        "engagement": 45445
+        "engagement": 46044
       },
       "search_query": "US intelligence finds no evidence that Alice Huang was a Chinese spy",
       "search_source": "on-image text",
@@ -335369,9 +335873,9 @@
       "first_flag_age": 12.7,
       "first_tier": "rising",
       "flag_reason": "score",
-      "peak_score": 20.67,
+      "peak_score": 21.58,
       "peak_tier": "viral",
-      "peak_age": 25.9,
+      "peak_age": 26.5,
       "points": [
         [
           0.43,
@@ -335757,6 +336261,13 @@
           12096,
           301,
           null
+        ],
+        [
+          26.45,
+          21.58,
+          12624,
+          322,
+          null
         ]
       ],
       "result_24": {
@@ -335774,13 +336285,13 @@
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 25.9,
-        "score": 20.67,
+        "age": 26.5,
+        "score": 21.58,
         "vscore": 97,
-        "likes": 11494,
-        "comments": 301,
+        "likes": 11980,
+        "comments": 322,
         "views": null,
-        "engagement": 12096
+        "engagement": 12624
       },
       "search_query": "one of the weird things i saw this year EM aleksandra tattoo",
       "search_source": "on-image text",
@@ -335801,9 +336312,9 @@
       "first_flag_age": 13.2,
       "first_tier": "rising",
       "flag_reason": "score",
-      "peak_score": 7.83,
+      "peak_score": 8.07,
       "peak_tier": "viral",
-      "peak_age": 26.5,
+      "peak_age": 27.0,
       "points": [
         [
           0.07,
@@ -336196,6 +336707,13 @@
           23499,
           177,
           null
+        ],
+        [
+          27.0,
+          8.07,
+          24241,
+          178,
+          null
         ]
       ],
       "result_24": {
@@ -336213,13 +336731,13 @@
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 26.5,
-        "score": 7.83,
-        "vscore": 76,
-        "likes": 23145,
-        "comments": 177,
+        "age": 27.0,
+        "score": 8.07,
+        "vscore": 77,
+        "likes": 23885,
+        "comments": 178,
         "views": null,
-        "engagement": 23499
+        "engagement": 24241
       },
       "search_query": "My camera cost 5 000 and y'all want to shoot reels Care",
       "search_source": "on-image text",
@@ -336242,7 +336760,7 @@
       "flag_reason": "speed",
       "peak_score": 2.7,
       "peak_tier": "rising",
-      "peak_age": 29.7,
+      "peak_age": 30.7,
       "points": [
         [
           0.49,
@@ -336677,6 +337195,13 @@
           88445,
           153,
           null
+        ],
+        [
+          30.74,
+          2.7,
+          92031,
+          159,
+          null
         ]
       ],
       "result_24": {
@@ -336694,13 +337219,13 @@
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 30.2,
-        "score": 2.63,
-        "vscore": 68,
-        "likes": 88139,
-        "comments": 153,
+        "age": 30.7,
+        "score": 2.7,
+        "vscore": 69,
+        "likes": 91713,
+        "comments": 159,
         "views": null,
-        "engagement": 88445
+        "engagement": 92031
       },
       "search_query": "Facts News The amount of sass in this picture is",
       "search_source": "on-image text",
@@ -337004,19 +337529,26 @@
           4103,
           82,
           null
+        ],
+        [
+          19.97,
+          1.51,
+          4142,
+          82,
+          null
         ]
       ],
       "result_24": null,
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 19.5,
-        "score": 1.52,
+        "age": 20.0,
+        "score": 1.51,
         "vscore": 26,
-        "likes": 3939,
+        "likes": 3978,
         "comments": 82,
         "views": null,
-        "engagement": 4103
+        "engagement": 4142
       },
       "search_query": "3 Perfume HUB ky Empress Brymex Men are getting really creative with",
       "search_source": "on-image text",
@@ -337037,9 +337569,9 @@
       "first_flag_age": 15.9,
       "first_tier": "rising",
       "flag_reason": "speed",
-      "peak_score": 21.9,
+      "peak_score": 22.77,
       "peak_tier": "rising",
-      "peak_age": 27.4,
+      "peak_age": 27.9,
       "points": [
         [
           0.39,
@@ -337439,6 +337971,13 @@
           7160,
           12,
           null
+        ],
+        [
+          27.89,
+          22.77,
+          7446,
+          12,
+          null
         ]
       ],
       "result_24": {
@@ -337456,13 +337995,13 @@
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 27.4,
-        "score": 21.9,
-        "vscore": 68,
-        "likes": 7136,
+        "age": 27.9,
+        "score": 22.77,
+        "vscore": 69,
+        "likes": 7422,
         "comments": 12,
         "views": null,
-        "engagement": 7160
+        "engagement": 7446
       },
       "search_query": "Lucia gaining conciousness after NickEh30 Logs off the",
       "search_source": "on-image text",
@@ -337483,9 +338022,9 @@
       "first_flag_age": 16.3,
       "first_tier": "rising",
       "flag_reason": "speed",
-      "peak_score": 6.83,
+      "peak_score": 6.92,
       "peak_tier": "rising",
-      "peak_age": 27.8,
+      "peak_age": 28.3,
       "points": [
         [
           0.05,
@@ -337892,6 +338431,13 @@
           14301,
           60,
           null
+        ],
+        [
+          28.3,
+          6.92,
+          14553,
+          62,
+          null
         ]
       ],
       "result_24": {
@@ -337909,13 +338455,13 @@
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 27.8,
-        "score": 6.83,
+        "age": 28.3,
+        "score": 6.92,
         "vscore": 64,
-        "likes": 14181,
-        "comments": 60,
+        "likes": 14429,
+        "comments": 62,
         "views": null,
-        "engagement": 14301
+        "engagement": 14553
       },
       "search_query": "ri imstillculture No One Painted Snow Like Him",
       "search_source": "on-image text",
@@ -338184,19 +338730,26 @@
           53137,
           160,
           2122282
+        ],
+        [
+          17.5,
+          2.33,
+          53738,
+          162,
+          2139586
         ]
       ],
       "result_24": null,
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 17.0,
+        "age": 17.5,
         "score": 2.33,
         "vscore": 52,
-        "likes": 52817,
-        "comments": 160,
-        "views": 2122282,
-        "engagement": 53137
+        "likes": 53414,
+        "comments": 162,
+        "views": 2139586,
+        "engagement": 53738
       },
       "search_query": "knew this looks familiar",
       "search_source": "on-image text",
@@ -338367,19 +338920,26 @@
           2492,
           290,
           825414
+        ],
+        [
+          10.15,
+          1.12,
+          2516,
+          291,
+          836420
         ]
       ],
       "result_24": null,
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 9.6,
-        "score": 1.14,
-        "vscore": 29,
-        "likes": 1912,
-        "comments": 290,
-        "views": 825414,
-        "engagement": 2492
+        "age": 10.2,
+        "score": 1.12,
+        "vscore": 28,
+        "likes": 1934,
+        "comments": 291,
+        "views": 836420,
+        "engagement": 2516
       },
       "search_query": "Vv VAVADA TOP Crypto and Sport CODE HONEY No thief is getting",
       "search_source": "on-image text",
@@ -338400,9 +338960,9 @@
       "first_flag_age": 18.4,
       "first_tier": "rising",
       "flag_reason": "speed",
-      "peak_score": 2.84,
+      "peak_score": 2.86,
       "peak_tier": "rising",
-      "peak_age": 27.4,
+      "peak_age": 27.9,
       "points": [
         [
           0.42,
@@ -338802,6 +339362,13 @@
           29172,
           188,
           null
+        ],
+        [
+          27.91,
+          2.86,
+          29384,
+          189,
+          null
         ]
       ],
       "result_24": {
@@ -338819,13 +339386,13 @@
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 27.4,
-        "score": 2.84,
-        "vscore": 53,
-        "likes": 28796,
-        "comments": 188,
+        "age": 27.9,
+        "score": 2.86,
+        "vscore": 52,
+        "likes": 29006,
+        "comments": 189,
         "views": null,
-        "engagement": 29172
+        "engagement": 29384
       },
       "search_query": "fi hardestpost Alternative views of iconic landmarks you probably haven’t seen before",
       "search_source": "on-image text",
@@ -339185,19 +339752,26 @@
           83937,
           292,
           null
+        ],
+        [
+          23.96,
+          3.61,
+          87821,
+          302,
+          null
         ]
       ],
       "result_24": null,
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 23.5,
-        "score": 3.49,
+        "age": 24.0,
+        "score": 3.61,
         "vscore": 78,
-        "likes": 83353,
-        "comments": 292,
+        "likes": 87217,
+        "comments": 302,
         "views": null,
-        "engagement": 83937
+        "engagement": 87821
       },
       "search_query": "I've got to stop drinking thought these were baby dinosaurs RAEN YN",
       "search_source": "on-image text",
@@ -339218,9 +339792,9 @@
       "first_flag_age": 2.1,
       "first_tier": "rising",
       "flag_reason": "score",
-      "peak_score": 75.55,
+      "peak_score": 82.4,
       "peak_tier": "viral",
-      "peak_age": 10.1,
+      "peak_age": 10.6,
       "points": [
         [
           0.09,
@@ -339375,19 +339949,26 @@
           28664,
           191,
           null
+        ],
+        [
+          10.6,
+          82.4,
+          32036,
+          200,
+          null
         ]
       ],
       "result_24": null,
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 10.1,
-        "score": 75.55,
+        "age": 10.6,
+        "score": 82.4,
         "vscore": 100,
-        "likes": 28282,
-        "comments": 191,
+        "likes": 31636,
+        "comments": 200,
         "views": null,
-        "engagement": 28664
+        "engagement": 32036
       },
       "search_query": "Dimson e1789 Young Henry Cavill should come with a warning Being this",
       "search_source": "on-image text",
@@ -339684,19 +340265,26 @@
           21005,
           618,
           null
+        ],
+        [
+          19.08,
+          1.0,
+          21639,
+          634,
+          null
         ]
       ],
       "result_24": null,
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 18.6,
-        "score": 0.98,
+        "age": 19.1,
+        "score": 1.0,
         "vscore": 31,
-        "likes": 19769,
-        "comments": 618,
+        "likes": 20371,
+        "comments": 634,
         "views": null,
-        "engagement": 21005
+        "engagement": 21639
       },
       "search_query": "Kristen Bell is reportedly in talks to star alongside Macaulay Culkin in",
       "search_source": "on-image text",
@@ -340021,19 +340609,26 @@
           103598,
           94,
           463381
+        ],
+        [
+          21.2,
+          1.87,
+          89934,
+          95,
+          468269
         ]
       ],
       "result_24": null,
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 20.7,
-        "score": 2.15,
-        "vscore": 49,
+        "age": 21.2,
+        "score": 1.87,
+        "vscore": 41,
         "likes": null,
-        "comments": 94,
-        "views": 463381,
-        "engagement": 103598
+        "comments": 95,
+        "views": 468269,
+        "engagement": 89934
       },
       "search_query": "This brand paid 7 million for a 60 sec ad and it",
       "search_source": "on-image text",
@@ -340449,6 +341044,13 @@
           1183,
           177,
           null
+        ],
+        [
+          27.24,
+          6.31,
+          1186,
+          177,
+          null
         ]
       ],
       "result_24": {
@@ -340466,13 +341068,13 @@
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 26.7,
-        "score": 6.33,
-        "vscore": 33,
-        "likes": 829,
+        "age": 27.2,
+        "score": 6.31,
+        "vscore": 35,
+        "likes": 832,
         "comments": 177,
         "views": null,
-        "engagement": 1183
+        "engagement": 1186
       },
       "search_query": "What do put here Please suggest something lam so confused",
       "search_source": "on-image text",
@@ -340895,6 +341497,13 @@
           1182,
           3,
           null
+        ],
+        [
+          28.06,
+          6.3,
+          1184,
+          3,
+          null
         ]
       ],
       "result_24": {
@@ -340912,13 +341521,13 @@
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 27.6,
-        "score": 6.32,
-        "vscore": 39,
-        "likes": 1176,
+        "age": 28.1,
+        "score": 6.3,
+        "vscore": 34,
+        "likes": 1178,
         "comments": 3,
         "views": null,
-        "engagement": 1182
+        "engagement": 1184
       },
       "search_query": "Yippee can’t wait to have chips and dip on my break at",
       "search_source": "on-image text",
@@ -341292,25 +341901,43 @@
           43649,
           476,
           null
+        ],
+        [
+          24.17,
+          1.88,
+          45819,
+          485,
+          null
         ]
       ],
-      "result_24": null,
+      "result_24": {
+        "age": 24.2,
+        "score": 1.88,
+        "vscore": 57,
+        "likes": 44849,
+        "comments": 485,
+        "views": null,
+        "engagement": 45819,
+        "verdict": "fizzled",
+        "label": "💤 Fizzled out",
+        "stale": false
+      },
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 23.7,
-        "score": 1.81,
-        "vscore": 56,
-        "likes": 42697,
-        "comments": 476,
+        "age": 24.2,
+        "score": 1.88,
+        "vscore": 57,
+        "likes": 44849,
+        "comments": 485,
         "views": null,
-        "engagement": 43649
+        "engagement": 45819
       },
       "search_query": "i probably missing something very obvious but if loki took steve and",
       "search_source": "on-image text",
       "x_search_url": "https://x.com/search?q=i+probably+missing+something+very+obvious+but+if+loki+took+steve+and&src=typed_query",
       "x_search_latest_url": "https://x.com/search?q=i+probably+missing+something+very+obvious+but+if+loki+took+steve+and&src=typed_query&f=live",
-      "peak_vscore": 56,
+      "peak_vscore": 57,
       "thumb": "thumbs/18658952719011143.jpg"
     },
     "17921412897606595": {
@@ -341325,9 +341952,9 @@
       "first_flag_age": 4.2,
       "first_tier": "rising",
       "flag_reason": "score",
-      "peak_score": 4.19,
+      "peak_score": 4.37,
       "peak_tier": "rising",
-      "peak_age": 4.7,
+      "peak_age": 10.9,
       "points": [
         [
           0.39,
@@ -341482,19 +342109,26 @@
           18518,
           59,
           null
+        ],
+        [
+          10.89,
+          4.37,
+          18869,
+          59,
+          null
         ]
       ],
       "result_24": null,
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 10.4,
-        "score": 2.84,
-        "vscore": 60,
-        "likes": 18400,
+        "age": 10.9,
+        "score": 4.37,
+        "vscore": 65,
+        "likes": 18751,
         "comments": 59,
         "views": null,
-        "engagement": 18518
+        "engagement": 18869
       },
       "search_query": "Aman ina rural town in the Dominican Republic has finally reached 92",
       "search_source": "on-image text",
@@ -341515,9 +342149,9 @@
       "first_flag_age": 19.6,
       "first_tier": "rising",
       "flag_reason": "score",
-      "peak_score": 2.78,
+      "peak_score": 2.97,
       "peak_tier": "rising",
-      "peak_age": 20.2,
+      "peak_age": 26.3,
       "points": [
         [
           0.31,
@@ -341903,6 +342537,13 @@
           18956,
           79,
           null
+        ],
+        [
+          26.32,
+          2.97,
+          19061,
+          79,
+          null
         ]
       ],
       "result_24": {
@@ -341920,13 +342561,13 @@
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 25.8,
-        "score": 1.91,
-        "vscore": 43,
-        "likes": 18798,
+        "age": 26.3,
+        "score": 2.97,
+        "vscore": 50,
+        "likes": 18903,
         "comments": 79,
         "views": null,
-        "engagement": 18956
+        "engagement": 19061
       },
       "search_query": "Jensen Huang has yet to be seen wearing his signature leather jacket",
       "search_source": "on-image text",
@@ -341947,9 +342588,9 @@
       "first_flag_age": 23.1,
       "first_tier": "rising",
       "flag_reason": "score",
-      "peak_score": 3.28,
+      "peak_score": 3.33,
       "peak_tier": "rising",
-      "peak_age": 23.1,
+      "peak_age": 29.8,
       "points": [
         [
           0.02,
@@ -342370,6 +343011,13 @@
           21295,
           41,
           null
+        ],
+        [
+          29.77,
+          3.33,
+          21361,
+          41,
+          null
         ]
       ],
       "result_24": {
@@ -342387,13 +343035,13 @@
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 29.3,
-        "score": 2.15,
-        "vscore": 46,
-        "likes": 21213,
+        "age": 29.8,
+        "score": 3.33,
+        "vscore": 49,
+        "likes": 21279,
         "comments": 41,
         "views": null,
-        "engagement": 21295
+        "engagement": 21361
       },
       "search_query": "Actors who spent hours in makeup for their",
       "search_source": "on-image text",
@@ -343376,7 +344024,18 @@
           null
         ]
       ],
-      "result_24": null,
+      "result_24": {
+        "age": 23.6,
+        "score": 35.15,
+        "vscore": 100,
+        "likes": 24430,
+        "comments": 112,
+        "views": null,
+        "engagement": 24654,
+        "verdict": "viral",
+        "label": "🔥 Went viral",
+        "stale": true
+      },
       "result_48": null,
       "status": "live",
       "last": {
@@ -343976,9 +344635,9 @@
       "first_flag_age": 23.9,
       "first_tier": "rising",
       "flag_reason": "score",
-      "peak_score": 8.9,
+      "peak_score": 9.22,
       "peak_tier": "rising",
-      "peak_age": 29.6,
+      "peak_age": 30.6,
       "points": [
         [
           23.89,
@@ -344070,6 +344729,13 @@
           26646,
           81,
           null
+        ],
+        [
+          30.57,
+          9.22,
+          27612,
+          81,
+          null
         ]
       ],
       "result_24": {
@@ -344087,13 +344753,13 @@
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 29.6,
-        "score": 8.9,
+        "age": 30.6,
+        "score": 9.22,
         "vscore": 83,
-        "likes": 26484,
+        "likes": 27450,
         "comments": 81,
         "views": null,
-        "engagement": 26646
+        "engagement": 27612
       },
       "search_query": "a woman gets fourth place on some reality show and gay people",
       "search_source": "on-image text",
@@ -344114,9 +344780,9 @@
       "first_flag_age": 23.8,
       "first_tier": "rising",
       "flag_reason": "score",
-      "peak_score": 231.9,
+      "peak_score": 253.51,
       "peak_tier": "rising",
-      "peak_age": 29.5,
+      "peak_age": 30.5,
       "points": [
         [
           23.77,
@@ -344201,6 +344867,13 @@
           84410,
           739,
           null
+        ],
+        [
+          30.46,
+          253.51,
+          86067,
+          750,
+          null
         ]
       ],
       "result_24": {
@@ -344218,13 +344891,13 @@
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 29.5,
-        "score": 231.9,
+        "age": 30.5,
+        "score": 253.51,
         "vscore": 86,
-        "likes": 82932,
-        "comments": 739,
+        "likes": 84567,
+        "comments": 750,
         "views": null,
-        "engagement": 84410
+        "engagement": 86067
       },
       "search_query": "The Russo Brothers confirmed that NONE of the footage shown in the",
       "search_source": "on-image text",
@@ -344360,19 +345033,26 @@
           1598,
           3,
           null
+        ],
+        [
+          8.44,
+          1.87,
+          1627,
+          3,
+          null
         ]
       ],
       "result_24": null,
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 7.9,
-        "score": 1.9,
+        "age": 8.4,
+        "score": 1.87,
         "vscore": 20,
-        "likes": 1592,
+        "likes": 1621,
         "comments": 3,
         "views": null,
-        "engagement": 1598
+        "engagement": 1627
       },
       "search_query": "skinny jeans were never the problem",
       "search_source": "on-image text",
@@ -344564,19 +345244,26 @@
           6361,
           9,
           null
+        ],
+        [
+          11.65,
+          2.5,
+          6489,
+          9,
+          null
         ]
       ],
       "result_24": null,
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 11.2,
-        "score": 2.51,
+        "age": 11.7,
+        "score": 2.5,
         "vscore": 49,
-        "likes": 6343,
+        "likes": 6471,
         "comments": 9,
         "views": null,
-        "engagement": 6361
+        "engagement": 6489
       },
       "search_query": "She’s going to love this in 15 years as her profile picture",
       "search_source": "on-image text",
@@ -345568,9 +346255,9 @@
       "first_flag_age": 22.9,
       "first_tier": "rising",
       "flag_reason": "speed",
-      "peak_score": 5.22,
+      "peak_score": 5.59,
       "peak_tier": "rising",
-      "peak_age": 28.1,
+      "peak_age": 29.1,
       "points": [
         [
           22.39,
@@ -345662,6 +346349,13 @@
           23463,
           75,
           null
+        ],
+        [
+          29.07,
+          5.59,
+          25179,
+          75,
+          null
         ]
       ],
       "result_24": {
@@ -345679,19 +346373,19 @@
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 28.1,
-        "score": 5.22,
-        "vscore": 67,
-        "likes": 23313,
+        "age": 29.1,
+        "score": 5.59,
+        "vscore": 78,
+        "likes": 25029,
         "comments": 75,
         "views": null,
-        "engagement": 23463
+        "engagement": 25179
       },
       "search_query": "want to call him papi too holy shit papi chulo",
       "search_source": "on-image text",
       "x_search_url": "https://x.com/search?q=want+to+call+him+papi+too+holy+shit+papi+chulo&src=typed_query",
       "x_search_latest_url": "https://x.com/search?q=want+to+call+him+papi+too+holy+shit+papi+chulo&src=typed_query&f=live",
-      "peak_vscore": 67,
+      "peak_vscore": 78,
       "thumb": "thumbs/18043591112843743.jpg"
     },
     "18375956122208053": {
@@ -345814,19 +346508,26 @@
           7220,
           221,
           null
+        ],
+        [
+          7.77,
+          4.4,
+          7366,
+          226,
+          null
         ]
       ],
       "result_24": null,
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 7.3,
-        "score": 4.47,
-        "vscore": 66,
-        "likes": 6778,
-        "comments": 221,
+        "age": 7.8,
+        "score": 4.4,
+        "vscore": 65,
+        "likes": 6914,
+        "comments": 226,
         "views": null,
-        "engagement": 7220
+        "engagement": 7366
       },
       "search_query": "Bro has been friend zoned from childhood",
       "search_source": "on-image text",
@@ -345941,19 +346642,26 @@
           153853,
           51,
           null
+        ],
+        [
+          6.48,
+          4.46,
+          153997,
+          51,
+          null
         ]
       ],
       "result_24": null,
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 6.0,
-        "score": 4.64,
+        "age": 6.5,
+        "score": 4.46,
         "vscore": 15,
         "likes": null,
         "comments": 51,
         "views": null,
-        "engagement": 153853
+        "engagement": 153997
       },
       "search_query": "North West leaked the private message she sent Ye asking to move",
       "search_source": "on-image text",
@@ -345974,9 +346682,9 @@
       "first_flag_age": 1.3,
       "first_tier": "rising",
       "flag_reason": "early",
-      "peak_score": 2.76,
+      "peak_score": 4.22,
       "peak_tier": "rising",
-      "peak_age": 6.3,
+      "peak_age": 6.8,
       "points": [
         [
           0.09,
@@ -346075,25 +346783,32 @@
           13993,
           80,
           null
+        ],
+        [
+          6.77,
+          4.22,
+          14376,
+          81,
+          null
         ]
       ],
       "result_24": null,
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 6.3,
-        "score": 2.76,
-        "vscore": 58,
-        "likes": 13833,
-        "comments": 80,
+        "age": 6.8,
+        "score": 4.22,
+        "vscore": 63,
+        "likes": 14214,
+        "comments": 81,
         "views": null,
-        "engagement": 13993
+        "engagement": 14376
       },
       "search_query": "my mirror broke during the move so ordered some star shaped acrylic",
       "search_source": "on-image text",
       "x_search_url": "https://x.com/search?q=my+mirror+broke+during+the+move+so+ordered+some+star+shaped+acrylic&src=typed_query",
       "x_search_latest_url": "https://x.com/search?q=my+mirror+broke+during+the+move+so+ordered+some+star+shaped+acrylic&src=typed_query&f=live",
-      "peak_vscore": 58,
+      "peak_vscore": 63,
       "thumb": "thumbs/18085697357342520.jpg"
     },
     "17935425519166703": {
@@ -346108,9 +346823,9 @@
       "first_flag_age": 3.0,
       "first_tier": "rising",
       "flag_reason": "early",
-      "peak_score": 11.83,
+      "peak_score": 12.92,
       "peak_tier": "rising",
-      "peak_age": 8.0,
+      "peak_age": 8.5,
       "points": [
         [
           0.47,
@@ -346223,25 +346938,32 @@
           2228,
           9,
           null
+        ],
+        [
+          8.47,
+          12.92,
+          2510,
+          9,
+          null
         ]
       ],
       "result_24": null,
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 8.0,
-        "score": 11.83,
-        "vscore": 45,
-        "likes": 2210,
+        "age": 8.5,
+        "score": 12.92,
+        "vscore": 47,
+        "likes": 2492,
         "comments": 9,
         "views": null,
-        "engagement": 2228
+        "engagement": 2510
       },
       "search_query": "A baby puma was photographed looking at its mother with a look",
       "search_source": "on-image text",
       "x_search_url": "https://x.com/search?q=A+baby+puma+was+photographed+looking+at+its+mother+with+a+look&src=typed_query",
       "x_search_latest_url": "https://x.com/search?q=A+baby+puma+was+photographed+looking+at+its+mother+with+a+look&src=typed_query&f=live",
-      "peak_vscore": 45,
+      "peak_vscore": 47,
       "thumb": "thumbs/17935425519166703.jpg"
     },
     "18124630169065561": {
@@ -346413,19 +347135,26 @@
           31034,
           410,
           null
+        ],
+        [
+          10.95,
+          1.84,
+          31431,
+          414,
+          null
         ]
       ],
       "result_24": null,
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 10.4,
-        "score": 1.86,
-        "vscore": 42,
-        "likes": 30214,
-        "comments": 410,
+        "age": 10.9,
+        "score": 1.84,
+        "vscore": 41,
+        "likes": 30603,
+        "comments": 414,
         "views": null,
-        "engagement": 31034
+        "engagement": 31431
       },
       "search_query": "A man ina rural town in the Dominican Republic has finally reached",
       "search_source": "on-image text",
@@ -346446,9 +347175,9 @@
       "first_flag_age": 2.1,
       "first_tier": "rising",
       "flag_reason": "early",
-      "peak_score": 18.01,
+      "peak_score": 19.07,
       "peak_tier": "viral",
-      "peak_age": 7.1,
+      "peak_age": 7.6,
       "points": [
         [
           0.42,
@@ -346554,25 +347283,32 @@
           5732,
           61,
           null
+        ],
+        [
+          7.6,
+          19.07,
+          6281,
+          68,
+          null
         ]
       ],
       "result_24": null,
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 7.1,
-        "score": 18.01,
-        "vscore": 83,
-        "likes": 5610,
-        "comments": 61,
+        "age": 7.6,
+        "score": 19.07,
+        "vscore": 86,
+        "likes": 6145,
+        "comments": 68,
         "views": null,
-        "engagement": 5732
+        "engagement": 6281
       },
       "search_query": "Anya Taylor Joy as Seren in The Lord of the Rings The",
       "search_source": "on-image text",
       "x_search_url": "https://x.com/search?q=Anya+Taylor+Joy+as+Seren+in+The+Lord+of+the+Rings+The&src=typed_query",
       "x_search_latest_url": "https://x.com/search?q=Anya+Taylor+Joy+as+Seren+in+The+Lord+of+the+Rings+The&src=typed_query&f=live",
-      "peak_vscore": 83,
+      "peak_vscore": 86,
       "thumb": "thumbs/17978790819173130.jpg"
     },
     "18118480304116098": {
@@ -346695,19 +347431,26 @@
           3303,
           118,
           720514
+        ],
+        [
+          7.53,
+          1.74,
+          3346,
+          119,
+          730650
         ]
       ],
       "result_24": null,
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 7.0,
-        "score": 1.78,
-        "vscore": 41,
-        "likes": 3067,
-        "comments": 118,
-        "views": 720514,
-        "engagement": 3303
+        "age": 7.5,
+        "score": 1.74,
+        "vscore": 40,
+        "likes": 3108,
+        "comments": 119,
+        "views": 730650,
+        "engagement": 3346
       },
       "search_query": "His mom really gave him a lesson in respect in front of",
       "search_source": "on-image text",
@@ -347039,19 +347782,26 @@
           8071,
           357,
           null
+        ],
+        [
+          21.85,
+          0.35,
+          8132,
+          359,
+          null
         ]
       ],
       "result_24": null,
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 21.3,
+        "age": 21.9,
         "score": 0.35,
         "vscore": 23,
-        "likes": 7357,
-        "comments": 357,
+        "likes": 7414,
+        "comments": 359,
         "views": null,
-        "engagement": 8071
+        "engagement": 8132
       },
       "search_query": "Dune with Doomsday with",
       "search_source": "on-image text",
@@ -347311,19 +348061,26 @@
           5998,
           16,
           null
+        ],
+        [
+          7.21,
+          0.65,
+          5459,
+          17,
+          null
         ]
       ],
       "result_24": null,
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 6.2,
-        "score": 0.77,
+        "age": 7.2,
+        "score": 0.65,
         "vscore": 0,
         "likes": null,
-        "comments": 16,
+        "comments": 17,
         "views": null,
-        "engagement": 5998
+        "engagement": 5459
       },
       "search_query": "Why does her dress look like rice or am just",
       "search_source": "on-image text",
@@ -347445,19 +348202,26 @@
           14495,
           186,
           null
+        ],
+        [
+          6.82,
+          1.15,
+          14908,
+          188,
+          null
         ]
       ],
       "result_24": null,
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 6.3,
-        "score": 1.16,
+        "age": 6.8,
+        "score": 1.15,
         "vscore": 29,
-        "likes": 14123,
-        "comments": 186,
+        "likes": 14532,
+        "comments": 188,
         "views": null,
-        "engagement": 14495
+        "engagement": 14908
       },
       "search_query": "Fe nugget m The difference between someone born into wealth and someone",
       "search_source": "on-image text",
@@ -347747,19 +348511,26 @@
           16088,
           3142,
           null
+        ],
+        [
+          18.91,
+          1.4,
+          16789,
+          3283,
+          null
         ]
       ],
       "result_24": null,
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 18.4,
-        "score": 1.72,
-        "vscore": 47,
-        "likes": 9804,
-        "comments": 3142,
+        "age": 18.9,
+        "score": 1.4,
+        "vscore": 45,
+        "likes": 10223,
+        "comments": 3283,
         "views": null,
-        "engagement": 16088
+        "engagement": 16789
       },
       "search_query": "you have 3 tickets who are you going to see et ol",
       "search_source": "on-image text",
@@ -347874,19 +348645,26 @@
           2566,
           35,
           null
+        ],
+        [
+          6.47,
+          8.59,
+          2610,
+          35,
+          null
         ]
       ],
       "result_24": null,
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 6.0,
-        "score": 8.8,
+        "age": 6.5,
+        "score": 8.59,
         "vscore": 54,
-        "likes": 2496,
+        "likes": 2540,
         "comments": 35,
         "views": null,
-        "engagement": 2566
+        "engagement": 2610
       },
       "search_query": "Kylie Jenner stuns in her first public appearance since reportedly undergoing another",
       "search_source": "on-image text",
@@ -347907,9 +348685,9 @@
       "first_flag_age": 18.7,
       "first_tier": "rising",
       "flag_reason": "score",
-      "peak_score": 3.49,
+      "peak_score": 3.53,
       "peak_tier": "rising",
-      "peak_age": 22.7,
+      "peak_age": 23.2,
       "points": [
         [
           0.23,
@@ -348239,19 +349017,26 @@
           82490,
           406,
           null
+        ],
+        [
+          23.24,
+          3.53,
+          84522,
+          416,
+          null
         ]
       ],
       "result_24": null,
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 22.7,
-        "score": 3.49,
+        "age": 23.2,
+        "score": 3.53,
         "vscore": 73,
-        "likes": 81678,
-        "comments": 406,
+        "likes": 83690,
+        "comments": 416,
         "views": null,
-        "engagement": 82490
+        "engagement": 84522
       },
       "search_query": "Disney is reportedly developing a direct sequel to GRAVITY FALLS’ titled JOURNAL",
       "search_source": "on-image text",
@@ -348514,25 +349299,32 @@
           1644,
           69,
           null
+        ],
+        [
+          7.53,
+          16.45,
+          1732,
+          71,
+          null
         ]
       ],
       "result_24": null,
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 7.0,
-        "score": 16.25,
-        "vscore": 56,
-        "likes": 1506,
-        "comments": 69,
+        "age": 7.5,
+        "score": 16.45,
+        "vscore": 58,
+        "likes": 1590,
+        "comments": 71,
         "views": null,
-        "engagement": 1644
+        "engagement": 1732
       },
       "search_query": "After 9 months my ex texted me at 1 24am just to",
       "search_source": "on-image text",
       "x_search_url": "https://x.com/search?q=After+9+months+my+ex+texted+me+at+1+24am+just+to&src=typed_query",
       "x_search_latest_url": "https://x.com/search?q=After+9+months+my+ex+texted+me+at+1+24am+just+to&src=typed_query&f=live",
-      "peak_vscore": 56,
+      "peak_vscore": 58,
       "thumb": "thumbs/17917466916589156.jpg"
     },
     "17965124685251476": {
@@ -349037,19 +349829,26 @@
           7422,
           110,
           345025
+        ],
+        [
+          4.94,
+          3.15,
+          7831,
+          112,
+          364001
         ]
       ],
       "result_24": null,
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 4.4,
-        "score": 3.16,
+        "age": 4.9,
+        "score": 3.15,
         "vscore": 56,
-        "likes": 7202,
-        "comments": 110,
-        "views": 345025,
-        "engagement": 7422
+        "likes": 7607,
+        "comments": 112,
+        "views": 364001,
+        "engagement": 7831
       },
       "search_query": "aw LocstaaJ Game so good I’ve got her on morning runs and",
       "search_source": "on-image text",
@@ -349162,9 +349961,9 @@
       "first_flag_age": 0.6,
       "first_tier": "rising",
       "flag_reason": "speed",
-      "peak_score": 3.96,
+      "peak_score": 4.03,
       "peak_tier": "rising",
-      "peak_age": 2.6,
+      "peak_age": 3.1,
       "points": [
         [
           0.11,
@@ -349207,19 +350006,26 @@
           35334,
           228,
           1165287
+        ],
+        [
+          3.11,
+          4.03,
+          39285,
+          253,
+          1299883
         ]
       ],
       "result_24": null,
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 2.6,
-        "score": 3.96,
+        "age": 3.1,
+        "score": 4.03,
         "vscore": 72,
-        "likes": 34878,
-        "comments": 228,
-        "views": 1165287,
-        "engagement": 35334
+        "likes": 38779,
+        "comments": 253,
+        "views": 1299883,
+        "engagement": 39285
       },
       "search_query": "Doom is so weak bro surely the Avengers are",
       "search_source": "on-image text",
@@ -349334,13 +350140,20 @@
           10,
           5,
           null
+        ],
+        [
+          6.27,
+          0.03,
+          10,
+          5,
+          null
         ]
       ],
       "result_24": null,
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 5.8,
+        "age": 6.3,
         "score": 0.03,
         "vscore": 0,
         "likes": null,
@@ -349671,19 +350484,26 @@
           188,
           94,
           null
+        ],
+        [
+          21.27,
+          0.28,
+          186,
+          93,
+          null
         ]
       ],
       "result_24": null,
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 20.8,
-        "score": 0.29,
+        "age": 21.3,
+        "score": 0.28,
         "vscore": 6,
         "likes": null,
-        "comments": 94,
+        "comments": 93,
         "views": null,
-        "engagement": 188
+        "engagement": 186
       },
       "search_query": "Do not befriend russians they will start sending you incomprehensible bullshit",
       "search_source": "on-image text",
@@ -349704,9 +350524,9 @@
       "first_flag_age": 1.8,
       "first_tier": "rising",
       "flag_reason": "early",
-      "peak_score": 2.34,
+      "peak_score": 2.36,
       "peak_tier": "rising",
-      "peak_age": 3.8,
+      "peak_age": 4.3,
       "points": [
         [
           0.27,
@@ -349763,19 +350583,26 @@
           10517,
           308,
           null
+        ],
+        [
+          4.27,
+          2.36,
+          11333,
+          344,
+          null
         ]
       ],
       "result_24": null,
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 3.8,
-        "score": 2.34,
-        "vscore": 57,
-        "likes": 9901,
-        "comments": 308,
+        "age": 4.3,
+        "score": 2.36,
+        "vscore": 56,
+        "likes": 10645,
+        "comments": 344,
         "views": null,
-        "engagement": 10517
+        "engagement": 11333
       },
       "search_query": "Just get a better Tvs Rockstar really scammed millions of people with",
       "search_source": "on-image text",
@@ -349796,9 +350623,9 @@
       "first_flag_age": 1.3,
       "first_tier": "rising",
       "flag_reason": "early",
-      "peak_score": 4.35,
+      "peak_score": 4.46,
       "peak_tier": "rising",
-      "peak_age": 3.3,
+      "peak_age": 3.8,
       "points": [
         [
           0.26,
@@ -349848,19 +350675,26 @@
           1521,
           28,
           95362
+        ],
+        [
+          3.77,
+          4.46,
+          1645,
+          28,
+          105231
         ]
       ],
       "result_24": null,
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 3.3,
-        "score": 4.35,
+        "age": 3.8,
+        "score": 4.46,
         "vscore": 41,
-        "likes": 1465,
+        "likes": 1589,
         "comments": 28,
-        "views": 95362,
-        "engagement": 1521
+        "views": 105231,
+        "engagement": 1645
       },
       "search_query": "wep a ee eee ee eee eee ee eee eee",
       "search_source": "on-image text",
@@ -350096,19 +350930,26 @@
           58852,
           157,
           null
+        ],
+        [
+          4.81,
+          8.57,
+          59091,
+          184,
+          null
         ]
       ],
       "result_24": null,
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 3.8,
-        "score": 9.62,
-        "vscore": 35,
+        "age": 4.8,
+        "score": 8.57,
+        "vscore": 37,
         "likes": null,
-        "comments": 157,
+        "comments": 184,
         "views": null,
-        "engagement": 58852
+        "engagement": 59091
       },
       "search_query": "Say something nice about Snyderverse",
       "search_source": "on-image text",
@@ -350195,19 +351036,26 @@
           60173,
           219,
           null
+        ],
+        [
+          4.76,
+          5.27,
+          61289,
+          223,
+          null
         ]
       ],
       "result_24": null,
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 4.3,
-        "score": 5.47,
-        "vscore": 33,
+        "age": 4.8,
+        "score": 5.27,
+        "vscore": 36,
         "likes": null,
-        "comments": 219,
+        "comments": 223,
         "views": null,
-        "engagement": 60173
+        "engagement": 61289
       },
       "search_query": "If you need to pick one would it be Vicky or",
       "search_source": "on-image text",
@@ -350469,19 +351317,26 @@
           65024,
           59,
           427409
+        ],
+        [
+          17.0,
+          1.93,
+          56801,
+          60,
+          431594
         ]
       ],
       "result_24": null,
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 16.5,
-        "score": 2.23,
-        "vscore": 44,
+        "age": 17.0,
+        "score": 1.93,
+        "vscore": 41,
         "likes": null,
-        "comments": 59,
-        "views": 427409,
-        "engagement": 65024
+        "comments": 60,
+        "views": 431594,
+        "engagement": 56801
       },
       "search_query": "The role that earned Jennifer Lawrence her first Oscar",
       "search_source": "on-image text",
@@ -350636,9 +351491,9 @@
       "first_flag_age": 2.9,
       "first_tier": "rising",
       "flag_reason": "score",
-      "peak_score": 17.73,
+      "peak_score": 20.46,
       "peak_tier": "rising",
-      "peak_age": 3.8,
+      "peak_age": 4.8,
       "points": [
         [
           0.35,
@@ -350695,25 +351550,32 @@
           2583,
           256,
           null
+        ],
+        [
+          4.85,
+          20.46,
+          3121,
+          301,
+          null
         ]
       ],
       "result_24": null,
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 3.8,
-        "score": 17.73,
-        "vscore": 49,
-        "likes": 2071,
-        "comments": 256,
+        "age": 4.8,
+        "score": 20.46,
+        "vscore": 52,
+        "likes": 2519,
+        "comments": 301,
         "views": null,
-        "engagement": 2583
+        "engagement": 3121
       },
       "search_query": "Will Smith was spotted enjoying some time at the beach in California",
       "search_source": "on-image text",
       "x_search_url": "https://x.com/search?q=Will+Smith+was+spotted+enjoying+some+time+at+the+beach+in+California&src=typed_query",
       "x_search_latest_url": "https://x.com/search?q=Will+Smith+was+spotted+enjoying+some+time+at+the+beach+in+California&src=typed_query&f=live",
-      "peak_vscore": 49,
+      "peak_vscore": 52,
       "thumb": "thumbs/18195282112404291.jpg"
     },
     "17873954451676439": {
@@ -350728,9 +351590,9 @@
       "first_flag_age": 11.2,
       "first_tier": "rising",
       "flag_reason": "score",
-      "peak_score": 3.61,
+      "peak_score": 3.94,
       "peak_tier": "rising",
-      "peak_age": 12.2,
+      "peak_age": 12.7,
       "points": [
         [
           0.22,
@@ -350913,25 +351775,32 @@
           2009,
           128,
           null
+        ],
+        [
+          12.73,
+          3.94,
+          2234,
+          157,
+          null
         ]
       ],
       "result_24": null,
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 12.2,
-        "score": 3.61,
-        "vscore": 48,
-        "likes": 1753,
-        "comments": 128,
+        "age": 12.7,
+        "score": 3.94,
+        "vscore": 52,
+        "likes": 1920,
+        "comments": 157,
         "views": null,
-        "engagement": 2009
+        "engagement": 2234
       },
       "search_query": "Celebrity News Entertainment believe we can all agree on this 1 ine",
       "search_source": "on-image text",
       "x_search_url": "https://x.com/search?q=Celebrity+News+Entertainment+believe+we+can+all+agree+on+this+1+ine&src=typed_query",
       "x_search_latest_url": "https://x.com/search?q=Celebrity+News+Entertainment+believe+we+can+all+agree+on+this+1+ine&src=typed_query&f=live",
-      "peak_vscore": 48,
+      "peak_vscore": 52,
       "thumb": "thumbs/17873954451676439.jpg"
     },
     "17994704808118846": {
@@ -350998,19 +351867,26 @@
           518,
           0,
           null
+        ],
+        [
+          3.6,
+          1.41,
+          552,
+          0,
+          null
         ]
       ],
       "result_24": null,
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 3.1,
-        "score": 1.43,
-        "vscore": 8,
-        "likes": 518,
+        "age": 3.6,
+        "score": 1.41,
+        "vscore": 7,
+        "likes": 552,
         "comments": 0,
         "views": null,
-        "engagement": 518
+        "engagement": 552
       },
       "search_query": "ilove this cast",
       "search_source": "on-image text",
@@ -351055,19 +351931,26 @@
           4123,
           11,
           null
+        ],
+        [
+          2.45,
+          0.72,
+          3533,
+          11,
+          null
         ]
       ],
       "result_24": null,
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 1.4,
-        "score": 1.09,
+        "age": 2.5,
+        "score": 0.72,
         "vscore": 0,
         "likes": null,
         "comments": 11,
         "views": null,
-        "engagement": 4123
+        "engagement": 3533
       },
       "search_query": "breaking bad season 3 promotional posters",
       "search_source": "on-image text",
@@ -351399,19 +352282,26 @@
           7212,
           39,
           null
+        ],
+        [
+          21.92,
+          2.92,
+          7249,
+          39,
+          null
         ]
       ],
       "result_24": null,
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 21.4,
-        "score": 2.94,
-        "vscore": 52,
-        "likes": 7134,
+        "age": 21.9,
+        "score": 2.92,
+        "vscore": 50,
+        "likes": 7171,
         "comments": 39,
         "views": null,
-        "engagement": 7212
+        "engagement": 7249
       },
       "search_query": "Stake com Puppies meeting kittens for the very first time Var Aga",
       "search_source": "on-image text",
@@ -351432,9 +352322,9 @@
       "first_flag_age": 0.8,
       "first_tier": "rising",
       "flag_reason": "score",
-      "peak_score": 4.41,
-      "peak_tier": "rising",
-      "peak_age": 1.3,
+      "peak_score": 5.11,
+      "peak_tier": "viral",
+      "peak_age": 1.8,
       "points": [
         [
           0.29,
@@ -351456,25 +352346,32 @@
           27653,
           414,
           1176122
+        ],
+        [
+          1.79,
+          5.11,
+          37825,
+          551,
+          1621549
         ]
       ],
       "result_24": null,
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 1.3,
-        "score": 4.41,
-        "vscore": 78,
-        "likes": 26825,
-        "comments": 414,
-        "views": 1176122,
-        "engagement": 27653
+        "age": 1.8,
+        "score": 5.11,
+        "vscore": 82,
+        "likes": 36723,
+        "comments": 551,
+        "views": 1621549,
+        "engagement": 37825
       },
       "search_query": "MrBeast contestant rips his hair out after getting into an accident while",
       "search_source": "on-image text",
       "x_search_url": "https://x.com/search?q=MrBeast+contestant+rips+his+hair+out+after+getting+into+an+accident+while&src=typed_query",
       "x_search_latest_url": "https://x.com/search?q=MrBeast+contestant+rips+his+hair+out+after+getting+into+an+accident+while&src=typed_query&f=live",
-      "peak_vscore": 78,
+      "peak_vscore": 82,
       "thumb": "thumbs/17984394288135236.jpg"
     },
     "17901866472396117": {
@@ -351489,9 +352386,9 @@
       "first_flag_age": 7.2,
       "first_tier": "rising",
       "flag_reason": "score",
-      "peak_score": 10.72,
+      "peak_score": 12.79,
       "peak_tier": "rising",
-      "peak_age": 7.7,
+      "peak_age": 8.2,
       "points": [
         [
           0.22,
@@ -351604,25 +352501,32 @@
           1137,
           74,
           null
+        ],
+        [
+          8.22,
+          12.79,
+          1407,
+          92,
+          null
         ]
       ],
       "result_24": null,
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 7.7,
-        "score": 10.72,
-        "vscore": 48,
-        "likes": 989,
-        "comments": 74,
+        "age": 8.2,
+        "score": 12.79,
+        "vscore": 52,
+        "likes": 1223,
+        "comments": 92,
         "views": null,
-        "engagement": 1137
+        "engagement": 1407
       },
       "search_query": "Utah might be the only place in the world that looks like",
       "search_source": "on-image text",
       "x_search_url": "https://x.com/search?q=Utah+might+be+the+only+place+in+the+world+that+looks+like&src=typed_query",
       "x_search_latest_url": "https://x.com/search?q=Utah+might+be+the+only+place+in+the+world+that+looks+like&src=typed_query&f=live",
-      "peak_vscore": 48,
+      "peak_vscore": 52,
       "thumb": "thumbs/17901866472396117.jpg"
     },
     "18119397083106064": {
@@ -351800,9 +352704,9 @@
       "first_flag_age": 4.9,
       "first_tier": "rising",
       "flag_reason": "early",
-      "peak_score": 1.54,
+      "peak_score": 1.77,
       "peak_tier": "rising",
-      "peak_age": 4.9,
+      "peak_age": 5.4,
       "points": [
         [
           0.43,
@@ -351873,25 +352777,32 @@
           409,
           1,
           null
+        ],
+        [
+          5.44,
+          1.77,
+          493,
+          4,
+          null
         ]
       ],
       "result_24": null,
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 4.9,
-        "score": 1.54,
-        "vscore": 10,
-        "likes": 407,
-        "comments": 1,
+        "age": 5.4,
+        "score": 1.77,
+        "vscore": 15,
+        "likes": 485,
+        "comments": 4,
         "views": null,
-        "engagement": 409
+        "engagement": 493
       },
       "search_query": "Elle Fanning sparkling at the Vanity Fair Oscar Party in a blush",
       "search_source": "on-image text",
       "x_search_url": "https://x.com/search?q=Elle+Fanning+sparkling+at+the+Vanity+Fair+Oscar+Party+in+a+blush&src=typed_query",
       "x_search_latest_url": "https://x.com/search?q=Elle+Fanning+sparkling+at+the+Vanity+Fair+Oscar+Party+in+a+blush&src=typed_query&f=live",
-      "peak_vscore": 10,
+      "peak_vscore": 15,
       "thumb": "thumbs/18114723986199811.jpg"
     },
     "18116116256332156": {
@@ -351906,9 +352817,9 @@
       "first_flag_age": 1.6,
       "first_tier": "rising",
       "flag_reason": "early",
-      "peak_score": 1.57,
+      "peak_score": 1.7,
       "peak_tier": "rising",
-      "peak_age": 1.6,
+      "peak_age": 2.1,
       "points": [
         [
           0.07,
@@ -351937,25 +352848,32 @@
           1488,
           3,
           null
+        ],
+        [
+          2.07,
+          1.7,
+          1854,
+          4,
+          null
         ]
       ],
       "result_24": null,
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 1.6,
-        "score": 1.57,
-        "vscore": 20,
-        "likes": 1482,
-        "comments": 3,
+        "age": 2.1,
+        "score": 1.7,
+        "vscore": 24,
+        "likes": 1846,
+        "comments": 4,
         "views": null,
-        "engagement": 1488
+        "engagement": 1854
       },
       "search_query": "They made Caesar EVIL and this was how Katniss hallucinated him in",
       "search_source": "on-image text",
       "x_search_url": "https://x.com/search?q=They+made+Caesar+EVIL+and+this+was+how+Katniss+hallucinated+him+in&src=typed_query",
       "x_search_latest_url": "https://x.com/search?q=They+made+Caesar+EVIL+and+this+was+how+Katniss+hallucinated+him+in&src=typed_query&f=live",
-      "peak_vscore": 20,
+      "peak_vscore": 24,
       "thumb": "thumbs/18116116256332156.jpg"
     },
     "18137403124779279": {
@@ -351970,9 +352888,9 @@
       "first_flag_age": 11.7,
       "first_tier": "rising",
       "flag_reason": "speed",
-      "peak_score": 1.3,
+      "peak_score": 1.35,
       "peak_tier": "rising",
-      "peak_age": 11.7,
+      "peak_age": 12.2,
       "points": [
         [
           0.24,
@@ -352148,19 +353066,26 @@
           11521,
           41,
           null
+        ],
+        [
+          12.24,
+          1.35,
+          12193,
+          42,
+          null
         ]
       ],
       "result_24": null,
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 11.7,
-        "score": 1.3,
-        "vscore": 44,
-        "likes": 11439,
-        "comments": 41,
+        "age": 12.2,
+        "score": 1.35,
+        "vscore": 42,
+        "likes": 12109,
+        "comments": 42,
         "views": null,
-        "engagement": 11521
+        "engagement": 12193
       },
       "search_query": "fact thesis A girl went viral for respecting her classmates' privacy by",
       "search_source": "on-image text",
@@ -352168,9 +353093,818 @@
       "x_search_latest_url": "https://x.com/search?q=fact+thesis+A+girl+went+viral+for+respecting+her+classmates%27+privacy+by&src=typed_query&f=live",
       "peak_vscore": 44,
       "thumb": "thumbs/18137403124779279.jpg"
+    },
+    "18126535906946383": {
+      "id": "18126535906946383",
+      "username": "craveboner",
+      "permalink": "https://www.instagram.com/p/DgSxXStxFy1/",
+      "type": "FEED",
+      "caption": "⚠️ The white Doom design and Secret Wars poster are fan-made, not official Marvel art ⚠️\n\n🎄💚🤍 “December 2026 vs December 2027” 😂 On the left, December 2026 is themed around Avengers: Doomsday 🎬 Doctor Doom stands in his dark hood and riveted armour against a golden sunset, next to a Christmas tree g",
+      "timestamp": "2026-11-28T17:17:11+0000",
+      "likes_hidden": false,
+      "first_flagged_at": "2026-11-28T22:46:14+00:00",
+      "first_flag_age": 5.5,
+      "first_tier": "rising",
+      "flag_reason": "speed",
+      "peak_score": 2.09,
+      "peak_tier": "rising",
+      "peak_age": 5.5,
+      "points": [
+        [
+          -0.02,
+          0.0,
+          0,
+          0,
+          null
+        ],
+        [
+          0.48,
+          0.07,
+          73,
+          2,
+          null
+        ],
+        [
+          0.99,
+          0.19,
+          193,
+          2,
+          null
+        ],
+        [
+          1.48,
+          0.36,
+          415,
+          2,
+          null
+        ],
+        [
+          1.98,
+          0.49,
+          647,
+          2,
+          null
+        ],
+        [
+          2.48,
+          0.67,
+          966,
+          2,
+          null
+        ],
+        [
+          2.98,
+          0.96,
+          1525,
+          2,
+          null
+        ],
+        [
+          3.49,
+          1.19,
+          2036,
+          2,
+          null
+        ],
+        [
+          3.98,
+          1.36,
+          2485,
+          2,
+          null
+        ],
+        [
+          4.48,
+          1.6,
+          3110,
+          2,
+          null
+        ],
+        [
+          5.48,
+          2.09,
+          4498,
+          2,
+          null
+        ]
+      ],
+      "result_24": null,
+      "result_48": null,
+      "status": "live",
+      "last": {
+        "age": 5.5,
+        "score": 2.09,
+        "vscore": 42,
+        "likes": 4494,
+        "comments": 2,
+        "views": null,
+        "engagement": 4498
+      },
+      "search_query": "The white Doom design and Secret Wars poster are fan-made, not official",
+      "search_source": "caption",
+      "x_search_url": "https://x.com/search?q=The+white+Doom+design+and+Secret+Wars+poster+are+fan-made%2C+not+official&src=typed_query",
+      "x_search_latest_url": "https://x.com/search?q=The+white+Doom+design+and+Secret+Wars+poster+are+fan-made%2C+not+official&src=typed_query&f=live",
+      "peak_vscore": 42,
+      "thumb": "thumbs/18126535906946383.jpg"
+    },
+    "18137044516755432": {
+      "id": "18137044516755432",
+      "username": "memegod",
+      "permalink": "https://www.instagram.com/p/DgS7dXOzdNI/",
+      "type": "FEED",
+      "caption": "Apparently, even the Australian Army’s dress code can change a lot in 105 years 😂🇦🇺\n\nPut the 1921 and 2026 uniforms side by side and the difference is easy to see. The older uniform has a more formal look, while today’s design puts comfort and practicality first.\n\nThe uniform is only part of the sto",
+      "timestamp": "2026-11-28T18:45:21+0000",
+      "likes_hidden": true,
+      "first_flagged_at": "2026-11-28T22:46:14+00:00",
+      "first_flag_age": 4.0,
+      "first_tier": "rising",
+      "flag_reason": "score",
+      "peak_score": 6.62,
+      "peak_tier": "rising",
+      "peak_age": 4.0,
+      "points": [
+        [
+          0.01,
+          0.82,
+          6846,
+          4,
+          null
+        ],
+        [
+          0.51,
+          5.71,
+          47919,
+          24,
+          null
+        ],
+        [
+          1.01,
+          8.12,
+          28958,
+          40,
+          null
+        ],
+        [
+          1.51,
+          11.15,
+          48720,
+          56,
+          null
+        ],
+        [
+          2.02,
+          9.91,
+          120543,
+          69,
+          null
+        ],
+        [
+          2.51,
+          9.27,
+          52365,
+          84,
+          null
+        ],
+        [
+          3.01,
+          6.13,
+          33362,
+          89,
+          null
+        ],
+        [
+          4.01,
+          6.62,
+          41749,
+          130,
+          null
+        ]
+      ],
+      "result_24": null,
+      "result_48": null,
+      "status": "live",
+      "last": {
+        "age": 4.0,
+        "score": 6.62,
+        "vscore": 41,
+        "likes": null,
+        "comments": 130,
+        "views": null,
+        "engagement": 41749
+      },
+      "search_query": "Chief of the Australian Army",
+      "search_source": "on-image text",
+      "x_search_url": "https://x.com/search?q=Chief+of+the+Australian+Army&src=typed_query",
+      "x_search_latest_url": "https://x.com/search?q=Chief+of+the+Australian+Army&src=typed_query&f=live",
+      "peak_vscore": 41,
+      "thumb": "thumbs/18137044516755432.jpg"
+    },
+    "18155169265550979": {
+      "id": "18155169265550979",
+      "username": "rejectness",
+      "permalink": "https://www.instagram.com/p/DgRsO-Fhh--/",
+      "type": "FEED",
+      "caption": "the hunger games fans never disappoint\n\n‘the hunger games: sunrise on the reaping’ has surpassed $300 million at the worldwide box office within its first week of release. directed by francis lawrence and based on suzanne collins’ bestselling novel, the prequel follows a young haymitch abernathy as ",
+      "timestamp": "2026-11-28T07:13:00+0000",
+      "likes_hidden": false,
+      "first_flagged_at": "2026-11-28T22:46:14+00:00",
+      "first_flag_age": 15.6,
+      "first_tier": "rising",
+      "flag_reason": "speed",
+      "peak_score": 1.65,
+      "peak_tier": "rising",
+      "peak_age": 15.6,
+      "points": [
+        [
+          0.3,
+          0.0,
+          0,
+          0,
+          null
+        ],
+        [
+          0.8,
+          0.0,
+          0,
+          0,
+          null
+        ],
+        [
+          1.3,
+          0.0,
+          0,
+          0,
+          null
+        ],
+        [
+          1.8,
+          0.0,
+          0,
+          0,
+          null
+        ],
+        [
+          2.51,
+          0.01,
+          32,
+          1,
+          null
+        ],
+        [
+          3.05,
+          0.01,
+          48,
+          2,
+          null
+        ],
+        [
+          3.55,
+          0.02,
+          41,
+          3,
+          null
+        ],
+        [
+          4.05,
+          0.03,
+          123,
+          3,
+          null
+        ],
+        [
+          4.55,
+          0.03,
+          123,
+          3,
+          null
+        ],
+        [
+          5.05,
+          0.03,
+          123,
+          3,
+          null
+        ],
+        [
+          5.55,
+          0.03,
+          123,
+          3,
+          null
+        ],
+        [
+          5.58,
+          0.03,
+          123,
+          3,
+          null
+        ],
+        [
+          6.05,
+          0.04,
+          164,
+          4,
+          null
+        ],
+        [
+          6.55,
+          0.05,
+          245,
+          6,
+          null
+        ],
+        [
+          7.05,
+          0.05,
+          245,
+          6,
+          null
+        ],
+        [
+          7.55,
+          0.05,
+          246,
+          6,
+          null
+        ],
+        [
+          8.37,
+          0.05,
+          284,
+          7,
+          null
+        ],
+        [
+          8.87,
+          0.05,
+          283,
+          7,
+          null
+        ],
+        [
+          9.37,
+          0.06,
+          322,
+          8,
+          null
+        ],
+        [
+          9.41,
+          0.06,
+          322,
+          8,
+          null
+        ],
+        [
+          10.05,
+          0.06,
+          363,
+          9,
+          null
+        ],
+        [
+          10.55,
+          0.07,
+          403,
+          10,
+          null
+        ],
+        [
+          11.06,
+          0.07,
+          401,
+          10,
+          null
+        ],
+        [
+          11.55,
+          0.06,
+          399,
+          10,
+          null
+        ],
+        [
+          12.05,
+          0.07,
+          481,
+          12,
+          null
+        ],
+        [
+          12.55,
+          0.09,
+          603,
+          15,
+          null
+        ],
+        [
+          13.05,
+          0.09,
+          603,
+          15,
+          null
+        ],
+        [
+          13.56,
+          0.09,
+          642,
+          16,
+          null
+        ],
+        [
+          14.05,
+          0.29,
+          1776,
+          16,
+          null
+        ],
+        [
+          14.55,
+          0.29,
+          1788,
+          16,
+          null
+        ],
+        [
+          15.05,
+          0.1,
+          832,
+          18,
+          null
+        ],
+        [
+          15.55,
+          1.65,
+          17925,
+          20,
+          null
+        ]
+      ],
+      "result_24": null,
+      "result_48": null,
+      "status": "live",
+      "last": {
+        "age": 15.6,
+        "score": 1.65,
+        "vscore": 59,
+        "likes": 17885,
+        "comments": 20,
+        "views": null,
+        "engagement": 17925
+      },
+      "search_query": "THE HUNGER GAMES SUNRISE ON THE REAPING’ has grossed over 300M worldwide",
+      "search_source": "on-image text",
+      "x_search_url": "https://x.com/search?q=THE+HUNGER+GAMES+SUNRISE+ON+THE+REAPING%E2%80%99+has+grossed+over+300M+worldwide&src=typed_query",
+      "x_search_latest_url": "https://x.com/search?q=THE+HUNGER+GAMES+SUNRISE+ON+THE+REAPING%E2%80%99+has+grossed+over+300M+worldwide&src=typed_query&f=live",
+      "peak_vscore": 59,
+      "thumb": "thumbs/18155169265550979.jpg"
+    },
+    "18112556168229377": {
+      "id": "18112556168229377",
+      "username": "rejectness",
+      "permalink": "https://www.instagram.com/p/DgRGny7umj4/",
+      "type": "FEED",
+      "caption": "destiny’s child will forever be iconic\n\nbeyoncé, kelly rowland, and michelle williams were photographed by stephanie pfriender stylander for entertainment weekly in 2000. as one of the best-selling girl groups of all time, destiny’s child dominated the early 2000s with hits like ‘say my name’ and ‘i",
+      "timestamp": "2026-11-28T01:44:21+0000",
+      "likes_hidden": false,
+      "first_flagged_at": "2026-11-28T22:46:14+00:00",
+      "first_flag_age": 21.0,
+      "first_tier": "rising",
+      "flag_reason": "speed",
+      "peak_score": 1.2,
+      "peak_tier": "rising",
+      "peak_age": 21.0,
+      "points": [
+        [
+          0.03,
+          0.0,
+          0,
+          0,
+          null
+        ],
+        [
+          0.53,
+          0.0,
+          0,
+          0,
+          null
+        ],
+        [
+          1.03,
+          0.0,
+          0,
+          0,
+          null
+        ],
+        [
+          1.53,
+          0.07,
+          581,
+          1,
+          null
+        ],
+        [
+          2.03,
+          0.06,
+          584,
+          1,
+          null
+        ],
+        [
+          2.2,
+          0.04,
+          439,
+          1,
+          null
+        ],
+        [
+          2.73,
+          0.05,
+          643,
+          2,
+          null
+        ],
+        [
+          3.28,
+          0.06,
+          845,
+          3,
+          null
+        ],
+        [
+          3.78,
+          0.05,
+          687,
+          4,
+          null
+        ],
+        [
+          4.28,
+          0.07,
+          1031,
+          6,
+          null
+        ],
+        [
+          4.78,
+          0.03,
+          520,
+          6,
+          null
+        ],
+        [
+          5.28,
+          0.04,
+          696,
+          8,
+          null
+        ],
+        [
+          5.78,
+          0.04,
+          257,
+          8,
+          null
+        ],
+        [
+          6.28,
+          0.04,
+          258,
+          8,
+          null
+        ],
+        [
+          6.78,
+          0.04,
+          258,
+          8,
+          null
+        ],
+        [
+          7.28,
+          0.04,
+          259,
+          8,
+          null
+        ],
+        [
+          7.99,
+          0.03,
+          259,
+          8,
+          null
+        ],
+        [
+          8.53,
+          0.04,
+          214,
+          9,
+          null
+        ],
+        [
+          9.03,
+          0.05,
+          136,
+          10,
+          null
+        ],
+        [
+          9.53,
+          0.08,
+          451,
+          11,
+          null
+        ],
+        [
+          10.03,
+          0.09,
+          493,
+          12,
+          null
+        ],
+        [
+          10.53,
+          0.09,
+          492,
+          12,
+          null
+        ],
+        [
+          11.03,
+          0.09,
+          531,
+          13,
+          null
+        ],
+        [
+          11.06,
+          0.09,
+          531,
+          13,
+          null
+        ],
+        [
+          11.53,
+          0.1,
+          613,
+          15,
+          null
+        ],
+        [
+          12.03,
+          0.1,
+          653,
+          16,
+          null
+        ],
+        [
+          12.53,
+          0.1,
+          654,
+          16,
+          null
+        ],
+        [
+          13.03,
+          0.1,
+          655,
+          16,
+          null
+        ],
+        [
+          13.85,
+          0.13,
+          853,
+          21,
+          null
+        ],
+        [
+          14.35,
+          0.12,
+          850,
+          21,
+          null
+        ],
+        [
+          14.85,
+          0.13,
+          925,
+          23,
+          null
+        ],
+        [
+          14.88,
+          0.14,
+          1006,
+          25,
+          null
+        ],
+        [
+          15.53,
+          0.17,
+          1210,
+          30,
+          null
+        ],
+        [
+          16.03,
+          0.16,
+          1208,
+          30,
+          null
+        ],
+        [
+          16.53,
+          0.18,
+          1323,
+          33,
+          null
+        ],
+        [
+          17.03,
+          0.19,
+          1478,
+          37,
+          null
+        ],
+        [
+          17.53,
+          0.21,
+          1602,
+          40,
+          null
+        ],
+        [
+          18.03,
+          0.21,
+          1647,
+          41,
+          null
+        ],
+        [
+          18.53,
+          0.21,
+          1688,
+          42,
+          null
+        ],
+        [
+          19.04,
+          0.21,
+          1726,
+          43,
+          null
+        ],
+        [
+          19.53,
+          0.73,
+          5217,
+          47,
+          null
+        ],
+        [
+          20.03,
+          0.72,
+          5253,
+          47,
+          null
+        ],
+        [
+          20.53,
+          0.23,
+          2264,
+          49,
+          null
+        ],
+        [
+          21.03,
+          1.2,
+          15110,
+          52,
+          null
+        ]
+      ],
+      "result_24": null,
+      "result_48": null,
+      "status": "live",
+      "last": {
+        "age": 21.0,
+        "score": 1.2,
+        "vscore": 50,
+        "likes": 15006,
+        "comments": 52,
+        "views": null,
+        "engagement": 15110
+      },
+      "search_query": "this is kelly's picture they're just in it ih 2000s PopCulture2000s destiny’'s",
+      "search_source": "on-image text",
+      "x_search_url": "https://x.com/search?q=this+is+kelly%27s+picture+they%27re+just+in+it+ih+2000s+PopCulture2000s+destiny%E2%80%99%27s&src=typed_query",
+      "x_search_latest_url": "https://x.com/search?q=this+is+kelly%27s+picture+they%27re+just+in+it+ih+2000s+PopCulture2000s+destiny%E2%80%99%27s&src=typed_query&f=live",
+      "peak_vscore": 50,
+      "thumb": "thumbs/18112556168229377.jpg"
     }
   },
-  "updated": "2026-11-28T22:16:02+00:00",
+  "updated": "2026-11-28T22:46:14+00:00",
   "thresholds": {
     "rising": 2.5,
     "viral": 5
