@@ -265512,7 +265512,7 @@
         "label": "💤 Fizzled out",
         "stale": false
       },
-      "status": "live",
+      "status": "done",
       "last": {
         "age": 59.7,
         "score": 2.04,
@@ -266410,7 +266410,7 @@
         "label": "🔥 Still viral",
         "stale": false
       },
-      "status": "live",
+      "status": "done",
       "last": {
         "age": 62.7,
         "score": 54.73,
@@ -269104,7 +269104,7 @@
         "label": "📈 Held up (rising)",
         "stale": false
       },
-      "status": "live",
+      "status": "done",
       "last": {
         "age": 59.5,
         "score": 2.92,
@@ -270002,7 +270002,7 @@
         "label": "🔥 Still viral — now cooling off",
         "stale": false
       },
-      "status": "live",
+      "status": "done",
       "last": {
         "age": 59.7,
         "score": 5.64,
@@ -271665,7 +271665,7 @@
         "label": "📈 Held up (rising)",
         "stale": false
       },
-      "status": "live",
+      "status": "done",
       "last": {
         "age": 57.5,
         "score": 2.74,
@@ -272563,7 +272563,7 @@
         "label": "🔥 Still viral",
         "stale": false
       },
-      "status": "live",
+      "status": "done",
       "last": {
         "age": 58.3,
         "score": 9.24,
@@ -279537,7 +279537,7 @@
         "label": "📈 Held up (rising)",
         "stale": false
       },
-      "status": "live",
+      "status": "done",
       "last": {
         "age": 56.9,
         "score": 4.67,
@@ -282182,7 +282182,7 @@
         "label": "🔥 Still viral",
         "stale": false
       },
-      "status": "live",
+      "status": "done",
       "last": {
         "age": 63.5,
         "score": 6.31,
@@ -284813,7 +284813,7 @@
         "label": "💤 Fizzled out",
         "stale": false
       },
-      "status": "live",
+      "status": "done",
       "last": {
         "age": 58.8,
         "score": 1.0,
@@ -285711,7 +285711,7 @@
         "label": "💤 Fizzled out",
         "stale": false
       },
-      "status": "live",
+      "status": "done",
       "last": {
         "age": 59.7,
         "score": 0.98,
@@ -288356,7 +288356,7 @@
         "label": "📈 Held up (rising) — cooling off",
         "stale": false
       },
-      "status": "live",
+      "status": "done",
       "last": {
         "age": 54.4,
         "score": 3.17,
@@ -289254,7 +289254,7 @@
         "label": "🔥 Still viral",
         "stale": false
       },
-      "status": "live",
+      "status": "done",
       "last": {
         "age": 57.3,
         "score": 6.7,
@@ -291759,7 +291759,7 @@
         "label": "🔥 Still viral — now cooling off",
         "stale": false
       },
-      "status": "live",
+      "status": "done",
       "last": {
         "age": 56.6,
         "score": 10.12,
@@ -292657,7 +292657,7 @@
         "label": "📈 Held up (rising)",
         "stale": false
       },
-      "status": "live",
+      "status": "done",
       "last": {
         "age": 62.6,
         "score": 1.36,
@@ -293555,7 +293555,7 @@
         "label": "📈 Held up (rising)",
         "stale": false
       },
-      "status": "live",
+      "status": "done",
       "last": {
         "age": 64.5,
         "score": 2.17,
@@ -294415,7 +294415,7 @@
         "label": "💤 Fizzled out",
         "stale": false
       },
-      "status": "live",
+      "status": "done",
       "last": {
         "age": 54.9,
         "score": 1.0,
@@ -295299,7 +295299,7 @@
         "label": "💤 Fizzled out",
         "stale": false
       },
-      "status": "live",
+      "status": "done",
       "last": {
         "age": 56.4,
         "score": 1.18,
@@ -296197,7 +296197,7 @@
         "label": "💤 Fizzled out",
         "stale": false
       },
-      "status": "live",
+      "status": "done",
       "last": {
         "age": 58.1,
         "score": 1.15,
@@ -300596,7 +300596,7 @@
         "label": "💤 Fizzled out",
         "stale": false
       },
-      "status": "live",
+      "status": "done",
       "last": {
         "age": 52.1,
         "score": 1.0,
@@ -302287,7 +302287,7 @@
         "label": "💤 Fizzled out",
         "stale": false
       },
-      "status": "live",
+      "status": "done",
       "last": {
         "age": 50.8,
         "score": 5.13,
@@ -303185,7 +303185,7 @@
         "label": "🔥 Still viral",
         "stale": false
       },
-      "status": "live",
+      "status": "done",
       "last": {
         "age": 59.5,
         "score": 117.42,
@@ -305634,7 +305634,7 @@
         "label": "💤 Fizzled out",
         "stale": false
       },
-      "status": "live",
+      "status": "done",
       "last": {
         "age": 56.5,
         "score": 1.59,
@@ -306532,7 +306532,7 @@
         "label": "💤 Fizzled out",
         "stale": false
       },
-      "status": "live",
+      "status": "done",
       "last": {
         "age": 63.8,
         "score": 2.32,
@@ -307271,8 +307271,19 @@
         "label": "💤 Fizzled out",
         "stale": false
       },
-      "result_48": null,
-      "status": "live",
+      "result_48": {
+        "age": 48.0,
+        "score": 1.44,
+        "vscore": 24,
+        "likes": 3363,
+        "comments": 294,
+        "views": null,
+        "engagement": 3951,
+        "verdict": "fizzled",
+        "label": "💤 Fizzled out",
+        "stale": true
+      },
+      "status": "done",
       "last": {
         "age": 48.0,
         "score": 1.44,
@@ -308170,7 +308181,7 @@
         "label": "💤 Fizzled out",
         "stale": false
       },
-      "status": "live",
+      "status": "done",
       "last": {
         "age": 58.2,
         "score": 1.77,
@@ -309054,7 +309065,7 @@
         "label": "📈 Held up (rising)",
         "stale": false
       },
-      "status": "live",
+      "status": "done",
       "last": {
         "age": 55.7,
         "score": 2.82,
@@ -309952,7 +309963,7 @@
         "label": "💤 Fizzled out",
         "stale": false
       },
-      "status": "live",
+      "status": "done",
       "last": {
         "age": 59.6,
         "score": 1.02,
@@ -310850,7 +310861,7 @@
         "label": "💤 Fizzled out",
         "stale": false
       },
-      "status": "live",
+      "status": "done",
       "last": {
         "age": 62.5,
         "score": 2.37,
@@ -311748,7 +311759,7 @@
         "label": "🔥 Still viral",
         "stale": false
       },
-      "status": "live",
+      "status": "done",
       "last": {
         "age": 59.6,
         "score": 18.94,
@@ -312646,7 +312657,7 @@
         "label": "💤 Fizzled out",
         "stale": false
       },
-      "status": "live",
+      "status": "done",
       "last": {
         "age": 63.5,
         "score": 2.16,
@@ -314316,7 +314327,7 @@
         "label": "💤 Fizzled out",
         "stale": false
       },
-      "status": "live",
+      "status": "done",
       "last": {
         "age": 58.5,
         "score": 1.1,
@@ -315214,7 +315225,7 @@
         "label": "📈 Held up (rising)",
         "stale": false
       },
-      "status": "live",
+      "status": "done",
       "last": {
         "age": 59.5,
         "score": 3.04,
@@ -316112,7 +316123,7 @@
         "label": "💤 Fizzled out",
         "stale": false
       },
-      "status": "live",
+      "status": "done",
       "last": {
         "age": 60.8,
         "score": 1.09,
@@ -316891,7 +316902,7 @@
         "label": "💤 Fizzled out",
         "stale": false
       },
-      "status": "live",
+      "status": "done",
       "last": {
         "age": 50.1,
         "score": 4.08,
@@ -317789,7 +317800,7 @@
         "label": "💤 Fizzled out",
         "stale": false
       },
-      "status": "live",
+      "status": "done",
       "last": {
         "age": 61.5,
         "score": 1.11,
@@ -319934,7 +319945,7 @@
         "label": "💤 Fizzled out",
         "stale": false
       },
-      "status": "live",
+      "status": "done",
       "last": {
         "age": 54.8,
         "score": 4.79,
@@ -322727,7 +322738,7 @@
         "label": "💤 Fizzled out",
         "stale": false
       },
-      "status": "live",
+      "status": "done",
       "last": {
         "age": 53.6,
         "score": 0.56,
@@ -323618,7 +323629,7 @@
         "label": "💤 Fizzled out",
         "stale": false
       },
-      "status": "live",
+      "status": "done",
       "last": {
         "age": 56.1,
         "score": 2.46,
@@ -326253,7 +326264,7 @@
         "label": "💤 Fizzled out",
         "stale": false
       },
-      "status": "live",
+      "status": "done",
       "last": {
         "age": 53.2,
         "score": 1.96,
@@ -339571,8 +339582,19 @@
         "label": "🔥 Went viral",
         "stale": false
       },
-      "result_48": null,
-      "status": "live",
+      "result_48": {
+        "age": 48.0,
+        "score": 9.61,
+        "vscore": 81,
+        "likes": 79372,
+        "comments": 200,
+        "views": null,
+        "engagement": 79772,
+        "verdict": "viral",
+        "label": "🔥 Still viral",
+        "stale": true
+      },
+      "status": "done",
       "last": {
         "age": 48.0,
         "score": 9.61,
@@ -351909,6 +351931,13 @@
           31771,
           97,
           null
+        ],
+        [
+          36.34,
+          10.71,
+          32103,
+          97,
+          null
         ]
       ],
       "result_24": {
@@ -351926,13 +351955,13 @@
       "result_48": null,
       "status": "live",
       "last": {
-        "age": 35.8,
-        "score": 11.42,
-        "vscore": 84,
-        "likes": 31577,
+        "age": 36.3,
+        "score": 10.71,
+        "vscore": 83,
+        "likes": 31909,
         "comments": 97,
         "views": null,
-        "engagement": 31771
+        "engagement": 32103
       },
       "search_query": "a woman gets fourth place on some reality show and gay people",
       "search_source": "on-image text",
@@ -369221,7 +369250,7 @@
       "thumb": "thumbs/17888519382511340.jpg"
     }
   },
-  "updated": "2026-11-29T04:29:53+00:00",
+  "updated": "2026-11-29T04:32:42+00:00",
   "thresholds": {
     "rising": 2.5,
     "viral": 5
